@@ -1,0 +1,12 @@
+cache_256/
+cache_384/
+*.npy
+*.pt
+*.jpg
+build/
+.venv/
+__pycache__/
+.DS_Store
+*_worst.png
+worst_*.png
+otsu_examples.png

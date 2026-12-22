@@ -1,0 +1,7 @@
+stage,median_ms
+1 load,1.07058
+2 grey,0.088584
+3 blur,0.556791
+4 otsu,0.467667
+5 regions,0.469125
+TOTAL,2.69383

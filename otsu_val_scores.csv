@@ -1,0 +1,1501 @@
+image_path,label,dice,iou
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024307.jpg,Nevus,0.6277342112776154,0.4574436063599986
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024323.jpg,"Melanoma, NOS",0.8272417440357269,0.7053813007315363
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024333.jpg,"Melanoma, NOS",0.880254423211016,0.7861200271362178
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024336.jpg,Pigmented benign keratosis,0.9020959420319945,0.8216527987897125
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024341.jpg,Nevus,0.9515147647008765,0.9075137471339001
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024351.jpg,"Melanoma, NOS",0.9014948221111572,0.8206559607153522
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024357.jpg,Nevus,0.7518254068955971,0.6023399378973828
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024359.jpg,Nevus,0.8360195728299437,0.7182419509085113
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024363.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024378.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024379.jpg,Nevus,0.8151987281399046,0.6880468037142398
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024384.jpg,Nevus,0.6562706448094148,0.4883949600969564
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024399.jpg,Nevus,0.8567424959894857,0.7493871616709776
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024403.jpg,Basal cell carcinoma,0.8979623873661737,0.8148200905957095
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024405.jpg,Nevus,0.8385991009927886,0.7220582502645208
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024406.jpg,Nevus,0.853693885413418,0.7447346520709301
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024418.jpg,"Squamous cell carcinoma, NOS",0.8882746890613373,0.7990055459934978
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024423.jpg,Nevus,0.9397639782910514,0.8863724293919824
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024434.jpg,Nevus,0.8984741610837294,0.815663263939126
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024437.jpg,Nevus,0.728300157817034,0.5726981585268215
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024453.jpg,Pigmented benign keratosis,0.7325735346740142,0.5780008187580288
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024455.jpg,Nevus,0.8319926078921622,0.712317930103774
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024459.jpg,"Melanoma, NOS",0.8725287916869865,0.7738812177674264
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024468.jpg,Solar or actinic keratosis,0.6647660101799161,0.4978648051563532
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024469.jpg,Nevus,0.8055702603897439,0.6744392187125233
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024473.jpg,Nevus,0.724491469816273,0.5680020577454826
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024480.jpg,Nevus,0.677441262551946,0.5122201709234513
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024481.jpg,"Melanoma, NOS",0.800634851928002,0.6675488721804511
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024488.jpg,Nevus,0.8065452041995526,0.6758070829642143
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024495.jpg,Pigmented benign keratosis,0.8075437628529869,0.6772103979136872
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024496.jpg,"Melanoma, NOS",0.7864328242519228,0.6480340272611143
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024499.jpg,Nevus,0.8570081669575853,0.7497937799576413
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024500.jpg,Nevus,0.9087651839552565,0.8327860975414431
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024507.jpg,Nevus,0.8699280991436933,0.769798893755795
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024516.jpg,"Melanoma, NOS",0.9475771456123433,0.9003768225497945
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024520.jpg,Nevus,0.6844919174533831,0.5203251325741111
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024529.jpg,Nevus,0.914141448325809,0.8418605231007056
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024537.jpg,"Melanoma, NOS",0.8774371556548997,0.7816374469144253
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024541.jpg,Nevus,0.8714890444876334,0.7722468623195244
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024544.jpg,Nevus,0.8779108919945794,0.7823896388720122
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024551.jpg,Nevus,0.9162737264450198,0.8454844630086703
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024578.jpg,Nevus,0.9602247568442429,0.9234926135863021
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024595.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024598.jpg,Nevus,0.9415728025510467,0.8895961902910734
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024609.jpg,Nevus,0.9081346997062173,0.831727777649743
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024610.jpg,Nevus,0.9304615708681113,0.8699655342195962
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024611.jpg,Nevus,0.9253588315939677,0.8610863410030266
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024623.jpg,Pigmented benign keratosis,0.6415124279864414,0.47222546691066725
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024630.jpg,"Melanoma, NOS",0.8970046487150249,0.8132442694976243
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024637.jpg,Nevus,0.7790749037672746,0.6381021294190614
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024639.jpg,Nevus,0.9063608688685939,0.8287568020092089
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024655.jpg,Nevus,0.6568619874182728,0.4890502548994787
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024660.jpg,Nevus,0.9092929165880552,0.8336728810301749
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024666.jpg,Basal cell carcinoma,0.8125724121950412,0.6843132335312648
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024676.jpg,Pigmented benign keratosis,0.3019380458083555,0.17781332716572867
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024679.jpg,"Melanoma, NOS",0.8650927690785822,0.7622585754222605
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024687.jpg,Nevus,0.9004299853398147,0.8188928156776688
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024701.jpg,"Melanoma, NOS",0.6600584143807775,0.4926023801819293
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024702.jpg,"Melanoma, NOS",0.6668896661552222,0.500250916390295
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024706.jpg,unknown,0.929761724596008,0.8687427332432517
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024710.jpg,"Squamous cell carcinoma, NOS",0.8160780349068447,0.689300527372708
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024711.jpg,Pigmented benign keratosis,0.8402864052349566,0.7245637276548419
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024713.jpg,Nevus,0.8618158054317557,0.757184829612464
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024721.jpg,Nevus,0.5249476145646694,0.35588404842295973
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024725.jpg,Nevus,0.930036487300294,0.8692226195205933
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024737.jpg,Nevus,0.9021731518872108,0.8217809151216193
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024741.jpg,Pigmented benign keratosis,0.5781014617726201,0.4065701217284564
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024744.jpg,Nevus,0.688763706908178,0.5252780986439229
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024746.jpg,Nevus,0.9354925122288642,0.8788031300630839
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024752.jpg,Nevus,0.912248057399744,0.8386544961887428
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024758.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024766.jpg,Nevus,0.9287015726889145,0.8668934341852034
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024769.jpg,Nevus,0.9176097655924145,0.8477624210039563
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024770.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024771.jpg,Solar or actinic keratosis,0.47585676006511674,0.31221262385118537
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024780.jpg,Nevus,0.7256280796899821,0.5694005557761016
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024791.jpg,Nevus,0.9444399552102694,0.8947287839020123
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024797.jpg,Nevus,0.8945418762478297,0.8092046700164054
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024805.jpg,"Melanoma, NOS",0.7484030334497624,0.5979584909929729
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024811.jpg,Nevus,0.8631231381371998,0.7592054751848425
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024813.jpg,Nevus,0.8728573383108887,0.7743982798085594
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024829.jpg,Basal cell carcinoma,0.7685516352505236,0.6241038254225757
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024841.jpg,Nevus,0.8303138265615525,0.7098603415313827
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024843.jpg,"Squamous cell carcinoma, NOS",0.826500441092358,0.7043040066088393
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024849.jpg,Nevus,0.8399841400209578,0.7241143582606997
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024862.jpg,Nevus,0.7401785300715311,0.5875265247809736
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024868.jpg,Nevus,0.22606347244242603,0.12743605474637765
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024871.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024872.jpg,Nevus,0.7643316987644851,0.6185573409953531
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024873.jpg,Nevus,0.27309558581052434,0.15814169190059196
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024874.jpg,Nevus,0.7517393750600376,0.602229502429586
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024880.jpg,Pigmented benign keratosis,0.8654954893847928,0.7628841324883415
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024890.jpg,Pigmented benign keratosis,0.7855223602649711,0.6467985367242777
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024893.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024900.jpg,"Melanoma, NOS",0.6877069342661867,0.5240498119081592
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024912.jpg,Nevus,0.6843758522124698,0.5201910084756173
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024914.jpg,Nevus,0.702826249395631,0.5418134995933858
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024929.jpg,"Melanoma, NOS",0.9005016394530532,0.8190113526000142
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024935.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024944.jpg,Nevus,0.8474690576135779,0.735311327831958
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024947.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024949.jpg,Basal cell carcinoma,0.49069938558299314,0.3251170647489163
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024957.jpg,Nevus,0.7902431883474538,0.6532248305905131
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024971.jpg,Pigmented benign keratosis,0.7329971535493939,0.5785284189398777
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024974.jpg,Nevus,0.8854397941609777,0.7944297576050936
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024986.jpg,Nevus,0.8783641749211708,0.783109950022717
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024987.jpg,"Melanoma, NOS",0.7498922343413232,0.5998620718480282
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0024993.jpg,Nevus,0.8764427833351655,0.7800606594266706
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025003.jpg,Nevus,0.7585047871256875,0.6109607022725408
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025011.jpg,Nevus,0.825709706049888,0.703156374794125
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025014.jpg,Nevus,0.9128314567374305,0.8396411599603893
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025015.jpg,Nevus,0.8457153421871629,0.7326748531767219
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025016.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025021.jpg,Nevus,0.7552155583369858,0.6067038862793214
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025023.jpg,Nevus,0.861495948597361,0.7566911576080879
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025039.jpg,Nevus,0.9322341646665971,0.8730698565341465
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025048.jpg,Nevus,0.9110734832102493,0.8366712254341757
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025062.jpg,Nevus,0.8188736681887366,0.6932989690721649
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025065.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025068.jpg,Pigmented benign keratosis,0.7787941977807882,0.6377255957722604
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025077.jpg,Nevus,0.863233076960488,0.75937561118717
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025078.jpg,Nevus,0.9192439154964378,0.8505563176345069
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025087.jpg,Nevus,0.8613859349610219,0.7565214249584508
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025097.jpg,"Melanoma, NOS",0.6511947275469481,0.4827937292702229
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025101.jpg,Nevus,0.8844234959313442,0.79279501917236
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025105.jpg,"Melanoma, NOS",0.5957461999809602,0.42424396499613015
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025106.jpg,Nevus,0.8465173388897157,0.7338795522725073
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025113.jpg,Pigmented benign keratosis,0.6296516434652426,0.45948290481222037
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025120.jpg,Nevus,0.8904610115805595,0.802550447415136
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025123.jpg,Nevus,0.7345291283078745,0.5804393801065514
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025134.jpg,Nevus,0.12000237769720026,0.06383113269590732
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025135.jpg,Nevus,0.808538715311469,0.6786109844289531
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025137.jpg,Nevus,0.9128091524743349,0.8396034188034188
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025154.jpg,Dermatofibroma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025156.jpg,Nevus,0.8557066148749001,0.7478035143769968
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025157.jpg,Pigmented benign keratosis,0.27411454541599223,0.15882545663035466
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025159.jpg,Nevus,0.42558689717925385,0.2703146311579629
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025163.jpg,Nevus,0.7209792434323887,0.5636962807133901
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025165.jpg,Nevus,0.7960371517027863,0.6611808269903312
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025170.jpg,Nevus,0.6698702722455692,0.5036127366136433
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025171.jpg,Nevus,0.7643521049753964,0.6185840707964602
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025176.jpg,Nevus,0.4474488664307274,0.2882023379172412
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025177.jpg,Nevus,0.7158051235132662,0.5573960281414195
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025182.jpg,"Squamous cell carcinoma, NOS",0.6586351527123749,0.49101864719669785
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025184.jpg,Nevus,0.9178650807343732,0.8481983756307092
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025186.jpg,Nevus,0.8212597550238907,0.6967266609621325
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025197.jpg,unknown,0.7984702895523348,0.6645447737241896
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025210.jpg,Nevus,0.8241308793456033,0.7008695652173913
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025213.jpg,Nevus,0.847300156379358,0.7350570584949325
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025225.jpg,Nevus,0.6296396803859491,0.4594701637035733
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025232.jpg,Nevus,0.8849366099861804,0.7936200021554046
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025233.jpg,Nevus,0.8908281325441247,0.8031470673588496
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025239.jpg,Nevus,0.25279379911024535,0.1446845821526455
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025242.jpg,Nevus,0.8511132342448027,0.740815596117813
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025243.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025251.jpg,Nevus,0.8412037385995327,0.7259289373119766
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025258.jpg,Nevus,0.9100285175433002,0.8349103918683964
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025267.jpg,Nevus,0.808035906333797,0.677902892064867
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025297.jpg,Pigmented benign keratosis,0.8594604116072434,0.7535559662759197
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025298.jpg,Nevus,0.8778948799891209,0.7823642048622051
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025303.jpg,"Melanoma, NOS",0.8130364578907113,0.6849717190520512
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025308.jpg,Nevus,0.9548014930437734,0.9135121096032726
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025315.jpg,Nevus,0.4131748431511251,0.2603783040417696
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025316.jpg,"Melanoma, NOS",0.8876416216329001,0.7979816926770709
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025321.jpg,unknown,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025331.jpg,"Squamous cell carcinoma, NOS",0.9111939066663522,0.8368743638056874
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025332.jpg,Nevus,0.8839509386081921,0.7920359141791045
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025335.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025338.jpg,Nevus,0.9185475597244613,0.8493647297984076
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025346.jpg,Nevus,0.6558291114294229,0.48790605198037507
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025350.jpg,"Squamous cell carcinoma, NOS",0.04193502388478266,0.021416564003908265
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025353.jpg,Nevus,0.8599006470628422,0.7542330805184133
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025361.jpg,Nevus,0.8619099244776832,0.7573301472487729
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025363.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025365.jpg,Nevus,0.7631755412854464,0.6170443476502913
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025379.jpg,Nevus,0.8669930347586242,0.7652142143485587
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025382.jpg,Nevus,0.567924551144687,0.3965744623292303
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025398.jpg,Nevus,0.8846735840899265,0.7931970152146526
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025407.jpg,Nevus,0.918078986989924,0.848563782337199
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025414.jpg,"Melanoma, NOS",0.5872491038491894,0.4156777429405366
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025416.jpg,Nevus,0.7602576838556248,0.613238472185125
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025417.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025432.jpg,Nevus,0.8208970805967882,0.6962047732120578
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025439.jpg,"Melanoma, NOS",0.8359336548872921,0.7181151301185972
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025455.jpg,Nevus,0.8524129947181824,0.7427872490668819
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025464.jpg,Nevus,0.8905421206934535,0.8026822264312335
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025471.jpg,"Squamous cell carcinoma, NOS",0.5810165110782364,0.40945966997807043
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025479.jpg,Nevus,0.8628962223187148,0.758854415274463
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025483.jpg,Nevus,0.6158270505546241,0.44490614471362105
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025490.jpg,Nevus,0.8157029249224963,0.6887654644161934
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025507.jpg,Pigmented benign keratosis,0.8889768662390033,0.8001425345930195
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025516.jpg,Nevus,0.9024073759766106,0.8221696795562472
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025519.jpg,Pigmented benign keratosis,0.8856916561389269,0.7948353442907997
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025521.jpg,Nevus,0.6495864561098028,0.4810278000015535
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025525.jpg,Nevus,0.7908,0.6539861065167053
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025536.jpg,Nevus,0.8454695711924527,0.732306009522584
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025542.jpg,Nevus,0.8764879593265748,0.7801322349880772
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025558.jpg,Nevus,0.7120803332040537,0.5528918856993225
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025562.jpg,Nevus,0.9071268465256961,0.8300385489769695
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025583.jpg,Pigmented benign keratosis,0.5073104421546348,0.33986332890739596
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025584.jpg,Basal cell carcinoma,0.7535694226846789,0.6045819449549987
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025597.jpg,Nevus,0.8181450769981186,0.6922550823074384
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025599.jpg,unknown,0.9711934156378601,0.944
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025607.jpg,Nevus,0.9205191690200781,0.8527424875015679
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025609.jpg,Nevus,0.6992604260241438,0.5375868006281811
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025612.jpg,unknown,0.9607021921226163,0.9243762325302238
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025614.jpg,Nevus,0.8158307819032373,0.6889478036040056
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025615.jpg,Nevus,0.7869315773111382,0.6487116164204837
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025631.jpg,Nevus,0.8659092314988556,0.7635272727272727
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025658.jpg,Nevus,0.8067508642704515,0.676095913346048
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025660.jpg,Nevus,0.9158277793678702,0.8447253692166121
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025672.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025687.jpg,Nevus,0.947476349848136,0.9001948314524133
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025689.jpg,Nevus,0.9527920773794409,0.9098404020809452
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025698.jpg,Nevus,0.8507493305979992,0.7402643768227488
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025703.jpg,Pigmented benign keratosis,0.7039249835094696,0.5431205559501754
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025707.jpg,unknown,0.927591249961104,0.864960538532962
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025709.jpg,"Melanoma, NOS",0.4689229389144301,0.3062699787180879
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025712.jpg,"Squamous cell carcinoma, NOS",0.5471807863704757,0.3766337760659665
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025715.jpg,Nevus,0.8998366573231967,0.8179118703717281
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025719.jpg,Pigmented benign keratosis,0.6324287159995983,0.46244661861400455
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025726.jpg,Nevus,0.25608475652075907,0.1468447262436051
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025731.jpg,Basal cell carcinoma,0.3239986646273767,0.19331647164549692
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025732.jpg,"Melanoma, NOS",0.8018567135646151,0.669249431718832
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025736.jpg,Nevus,0.9260924788026501,0.8623577547628181
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025752.jpg,Basal cell carcinoma,0.7136975631467676,0.5548442906574395
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025762.jpg,Nevus,0.9206535313102076,0.852973125884017
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025763.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025771.jpg,Dermatofibroma,0.9308901664455511,0.8707151849409508
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025786.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025788.jpg,Nevus,0.7213603119613061,0.5641623036649215
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025794.jpg,Nevus,0.9154803026975221,0.8441343250607556
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025811.jpg,"Squamous cell carcinoma, NOS",0.7386056957366901,0.585547035720965
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025820.jpg,Nevus,0.8598828730462934,0.7542057326547014
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025825.jpg,Solar or actinic keratosis,0.5956839664704833,0.4241808483616967
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025827.jpg,Nevus,0.888465576721164,0.79931449545246
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025831.jpg,"Squamous cell carcinoma, NOS",0.7960260115606936,0.6611654564004081
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025833.jpg,Nevus,0.8536872355350394,0.7447245306855642
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025835.jpg,"Melanoma, NOS",0.7847611680526011,0.6457670273711013
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025842.jpg,Pigmented benign keratosis,0.5318008009593411,0.36221297580520884
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025850.jpg,Nevus,0.8881566380133715,0.7988145348337772
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025852.jpg,Nevus,0.89229986384059,0.8055427951235519
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025853.jpg,Nevus,0.8368156686245269,0.7194179340732582
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025862.jpg,Nevus,0.912203981590873,0.8385799967579834
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025864.jpg,Nevus,0.8325757495860534,0.71317325238947
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025865.jpg,Nevus,0.1170737816436781,0.06217651042422483
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025869.jpg,Nevus,0.8895982388552559,0.8011498810467883
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025871.jpg,Nevus,0.8919932245969967,0.8050431138135972
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025874.jpg,Pigmented benign keratosis,0.6785713017825001,0.5135133682943603
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025882.jpg,Nevus,0.8580168765469738,0.7513393665158371
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025887.jpg,Nevus,0.8183948447568834,0.6926127912741695
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025889.jpg,Nevus,0.8638011541184294,0.7602552645159666
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025901.jpg,Nevus,0.8449628377914246,0.7315460189832766
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025905.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025909.jpg,Nevus,0.9332366061761012,0.8748299872109783
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025910.jpg,Nevus,0.8859450184191896,0.7952435320221451
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025914.jpg,Nevus,0.9519668541361438,0.9083365902053333
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025915.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025925.jpg,Nevus,0.6779790298159132,0.5128353067814855
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025941.jpg,"Melanoma, NOS",0.8752990695613646,0.7782505071992751
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025950.jpg,Nevus,0.8666680271275908,0.7647080007202449
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025967.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025970.jpg,Nevus,0.8145882465612393,0.6871774674059038
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025973.jpg,Pigmented benign keratosis,0.5586497168191761,0.38758775249714295
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025976.jpg,Nevus,0.916475405560482,0.8458279676010062
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025982.jpg,Pigmented benign keratosis,0.6691929102777515,0.5028474190180472
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025983.jpg,Nevus,0.7985625944108762,0.6646726585138254
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025989.jpg,Nevus,0.8259954076431301,0.7035708488881675
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025994.jpg,Nevus,0.780060558028003,0.6394256396588486
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0025995.jpg,Nevus,0.9157410844302316,0.8445778690683099
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026010.jpg,Nevus,0.9127357936066332,0.8394792988121323
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026012.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026014.jpg,"Squamous cell carcinoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026018.jpg,Pigmented benign keratosis,0.47644207767353813,0.3127167472215395
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026019.jpg,Nevus,0.8074497810672214,0.6770782213178527
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026029.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026030.jpg,Nevus,0.8276023270309578,0.705905808338133
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026031.jpg,Nevus,0.8042638872438707,0.6726098498355719
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026041.jpg,Nevus,0.9031356606143487,0.8233795449309537
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026042.jpg,Pigmented benign keratosis,0.7068965517241379,0.5466666666666666
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026047.jpg,Nevus,0.5369395630204881,0.3669975275450683
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026061.jpg,Nevus,0.8897934953144214,0.8014666564815522
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026069.jpg,Pigmented benign keratosis,0.52655958055968,0.35736740597878497
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026074.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026083.jpg,"Squamous cell carcinoma, NOS",0.5810541242704679,0.40949703171146445
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026088.jpg,Nevus,0.9103355633051028,0.8354274331153511
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026109.jpg,Nevus,0.5956662650369521,0.42416289675803154
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026118.jpg,Basal cell carcinoma,0.2876719805831602,0.16800051001976327
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026125.jpg,Nevus,0.8466776586974444,0.7341205735607371
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026129.jpg,Nevus,0.8857301089163744,0.7948972829688535
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026132.jpg,"Squamous cell carcinoma, NOS",0.41454908363119614,0.2614707773991817
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026143.jpg,Nevus,0.6730172608303249,0.5071786097620591
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026154.jpg,Basal cell carcinoma,0.49803881958823626,0.3315923381266742
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026155.jpg,Nevus,0.8668538781834028,0.7649974363356691
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026159.jpg,Pigmented benign keratosis,0.8423733457986106,0.7276727282853881
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026168.jpg,Nevus,0.9473624985294644,0.89998930990583
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026186.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026189.jpg,Nevus,0.8750104519022462,0.7777942945174935
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026214.jpg,Nevus,0.7405472712363713,0.5879913190258018
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026218.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026235.jpg,Nevus,0.7938239501631396,0.658132741294695
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026243.jpg,Nevus,0.8455405314166815,0.7324124877716813
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026245.jpg,Pigmented benign keratosis,0.7491259940249774,0.5988820540251404
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026256.jpg,Nevus,0.8953212726138491,0.8104811384684888
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026263.jpg,Pigmented benign keratosis,0.10627095557418273,0.0561172971851442
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026284.jpg,Nevus,0.7616768399257845,0.6150872926257275
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026285.jpg,Nevus,0.8564687043752649,0.7489683121504411
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026286.jpg,Pigmented benign keratosis,0.873288280277432,0.7750769473601137
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026287.jpg,Nevus,0.687464816286117,0.5237686766924612
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026291.jpg,Pigmented benign keratosis,0.9482498573253254,0.9015923258292691
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026295.jpg,Nevus,0.33314812756972995,0.19986666666666666
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026308.jpg,Nevus,0.8615642994241842,0.7567966280295048
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026309.jpg,Nevus,0.8865869322257252,0.7962785401809792
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026313.jpg,Dermatofibroma,0.9229595728451564,0.8569405099150141
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026327.jpg,"Squamous cell carcinoma, NOS",0.5266954233005163,0.357492558993081
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026336.jpg,unknown,0.8919494637872778,0.804971826317534
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026353.jpg,Nevus,0.9204647824958393,0.852649147124551
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026372.jpg,Nevus,0.7997160298168692,0.6662723569447105
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026381.jpg,Nevus,0.7157662624035281,0.5573489010989011
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026382.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026383.jpg,Nevus,0.7984984552692482,0.6645837941458379
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026387.jpg,Nevus,0.8160774465538105,0.689299687870928
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026390.jpg,Nevus,0.8263957868695766,0.7041520281060364
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026426.jpg,Nevus,0.8171352854221399,0.6908104328006424
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026441.jpg,Pigmented benign keratosis,0.8113169579973974,0.6825343084145901
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026447.jpg,Nevus,0.6492956912878788,0.480708980566571
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026451.jpg,Nevus,0.8267153725569154,0.704616214361011
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026459.jpg,Nevus,0.36583774475841985,0.2238686786364048
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026463.jpg,Nevus,0.8395657418576599,0.7234927234927235
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026466.jpg,"Squamous cell carcinoma, NOS",0.283440014129369,0.165120949143883
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026470.jpg,Nevus,0.9025347642710987,0.822381187930444
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026471.jpg,Dermatofibroma,0.7170351688983404,0.558889185046978
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026476.jpg,Nevus,0.6997779296207721,0.5381987781646194
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026477.jpg,Pigmented benign keratosis,0.6799072194839084,0.5150450252580716
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026488.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026492.jpg,"Squamous cell carcinoma, NOS",0.7718125755263442,0.6284159568374568
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026494.jpg,Nevus,0.7671120966330163,0.6222074971601667
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026495.jpg,Nevus,0.7293006993006993,0.5739364922128667
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026503.jpg,Nevus,0.7687188664982523,0.6243244094157651
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026507.jpg,Nevus,0.8919328703100659,0.8049447965843475
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026509.jpg,Nevus,0.9235604727181292,0.8579771081523009
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026519.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026520.jpg,Nevus,0.8181020709713787,0.6921935057824838
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026524.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026525.jpg,Solar or actinic keratosis,0.42758551341567647,0.2719292636030713
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026546.jpg,Nevus,0.7219619099019535,0.5648985859619937
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026557.jpg,Nevus,0.659471842007911,0.4919492649790373
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026566.jpg,Pigmented benign keratosis,0.924855785113466,0.8602155620686395
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026570.jpg,Nevus,0.6269829475795965,0.45664614760197525
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026583.jpg,Nevus,0.7658369169698974,0.6205313766877744
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026585.jpg,Nevus,0.8545468382688698,0.7460338552624779
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026586.jpg,"Melanoma, NOS",0.76658438217092,0.6215134388521656
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026593.jpg,Basal cell carcinoma,0.5660405622456538,0.3947395911924135
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026595.jpg,Nevus,0.8909902670831582,0.8034106830962937
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026600.jpg,Nevus,0.7632829829935566,0.6171848308848651
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026602.jpg,Nevus,0.8259064756535506,0.7034418115143641
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026617.jpg,Nevus,0.8201823363170901,0.6951771969211032
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026628.jpg,Nevus,0.8958783172897942,0.8113945512697006
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026655.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026665.jpg,Nevus,0.8144177359497417,0.6869348173002169
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026669.jpg,Nevus,0.7646996240868147,0.6190394166451354
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026683.jpg,Nevus,0.9300999781275797,0.8693335443622311
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026701.jpg,Nevus,0.5494249583680266,0.37876355417634555
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026706.jpg,Nevus,0.7512979956532239,0.6016631614572002
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026717.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026724.jpg,Nevus,0.8967199960698905,0.8127764419509009
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026726.jpg,Nevus,0.7676193383447171,0.6228751896460971
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026731.jpg,Nevus,0.9070313503201072,0.829878652590591
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026736.jpg,Nevus,0.8686674379186957,0.7678267797053543
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026758.jpg,Nevus,0.8850116119811826,0.793740653706473
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026759.jpg,Nevus,0.7776566757493188,0.6362015158270173
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026766.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026771.jpg,Nevus,0.8319389903818792,0.7122393295653868
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026780.jpg,Nevus,0.8965743065192646,0.81253709408473
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026782.jpg,Nevus,0.7846026208730246,0.645552338969669
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026799.jpg,Nevus,0.9364583857811792,0.880509397339393
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026812.jpg,Nevus,0.9006037425717537,0.8191802878049482
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026815.jpg,Nevus,0.8533244130109274,0.7441724779818298
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026818.jpg,Nevus,0.7572781695916024,0.6093706178338695
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026837.jpg,Nevus,0.9142239189919876,0.8420004225394622
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026844.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026850.jpg,Nevus,0.7636231658630165,0.617629791159943
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026858.jpg,Nevus,0.9019909486074092,0.8214786093643087
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026860.jpg,Nevus,0.9267237650315772,0.8634531678220216
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026873.jpg,Nevus,0.8883764736448962,0.7991702699544233
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026877.jpg,"Melanoma, NOS",0.8353051895670879,0.7171880410943091
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026892.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026893.jpg,Pigmented benign keratosis,0.3750866410270565,0.2308348558744923
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026909.jpg,"Melanoma, NOS",0.9272851273890522,0.8644283313906843
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026913.jpg,Nevus,0.9186569747317411,0.8495518565941101
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026921.jpg,Nevus,0.8150605269404225,0.6878499243812786
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026940.jpg,Basal cell carcinoma,0.7318307954750918,0.577076617902306
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026945.jpg,Nevus,0.8740051721027203,0.7762070930066942
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026951.jpg,Nevus,0.8651999858291707,0.7624250749250749
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026952.jpg,Basal cell carcinoma,0.00022196901312576765,0.00011099682549079096
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026961.jpg,Pigmented benign keratosis,0.6787611360907085,0.5137308284153744
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026971.jpg,Nevus,0.8039118696996966,0.6721175884404584
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026979.jpg,Nevus,0.9277393142904523,0.8652180637179091
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026989.jpg,"Melanoma, NOS",0.8705664724043283,0.770799211404307
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026994.jpg,Nevus,0.8975619395795766,0.8141608783329599
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0026998.jpg,Nevus,0.47969322319731034,0.31552396563418494
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027013.jpg,Nevus,0.8043610897418892,0.6727458288959887
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027017.jpg,Pigmented benign keratosis,0.6700091670821339,0.5037697632939327
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027019.jpg,Nevus,0.9008872811901634,0.8196495825884722
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027025.jpg,Pigmented benign keratosis,0.8844521264151034,0.7928410311722887
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027029.jpg,Nevus,0.7149728008491443,0.5563872899512144
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027031.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027033.jpg,"Melanoma, NOS",0.8127671759628562,0.6845895425962615
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027046.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027055.jpg,Nevus,0.7781194715870575,0.6368212386506638
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027064.jpg,Pigmented benign keratosis,0.6634813708809334,0.49642508261800344
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027066.jpg,Nevus,0.8352737977058718,0.7171417592054311
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027073.jpg,Nevus,0.4889106944411605,0.3235485107614793
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027080.jpg,Nevus,0.8412701274815629,0.7260278235971491
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027084.jpg,"Squamous cell carcinoma, NOS",0.6204182975689083,0.4497147914296126
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027086.jpg,Nevus,0.8894676661161225,0.8009381077679899
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027104.jpg,Nevus,0.8938453798423612,0.8080654942389327
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027109.jpg,Nevus,0.8329657931175958,0.71374582527685
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027110.jpg,Nevus,0.8691332910695749,0.768555024395052
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027120.jpg,Basal cell carcinoma,0.6631385113983722,0.4960413005030331
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027124.jpg,Nevus,0.8412545567095399,0.726004629904434
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027145.jpg,Nevus,0.8484714808769686,0.7368219429972418
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027176.jpg,Nevus,0.814888527763069,0.6876049610969879
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027183.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027185.jpg,Nevus,0.7004517776468278,0.5389963724304716
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027199.jpg,Nevus,0.9197882316141849,0.8514888085219117
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027226.jpg,Nevus,0.873111829915523,0.7747990023269747
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027244.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027258.jpg,Nevus,0.7017685471842372,0.5405573448880444
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027261.jpg,"Melanoma, NOS",0.16318678127540945,0.0888423382475001
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027318.jpg,Nevus,0.8245343928482741,0.7014534392428595
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027319.jpg,Nevus,0.6201248808574374,0.44940652400687925
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027324.jpg,Nevus,0.07297344956337067,0.03786841937742695
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027334.jpg,Solar or actinic keratosis,0.9254473927800062,0.8612397257815585
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027340.jpg,Nevus,0.8861359714998572,0.7955512960527782
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027343.jpg,"Squamous cell carcinoma, NOS",0.8589584973568778,0.7527846229669788
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027355.jpg,Pigmented benign keratosis,0.7976663333730839,0.663431754024567
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027385.jpg,unknown,0.5861034955448937,0.4145306913894443
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027390.jpg,Nevus,0.8263980375232817,0.7041552962124291
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027395.jpg,Nevus,0.8721270419488872,0.7732493590908174
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027402.jpg,"Melanoma, NOS",0.8833469348567039,0.7910665921499506
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027403.jpg,Nevus,0.6682819793793472,0.5018194310143009
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027406.jpg,Nevus,0.8375184292434065,0.7204573821314973
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027412.jpg,Nevus,0.8500443188499917,0.7391974602011692
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027416.jpg,Nevus,0.8119223428251943,0.6833916435697548
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027418.jpg,Nevus,0.6850624660510592,0.5209847984137476
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027429.jpg,Nevus,0.4389280167930738,0.28117090147975077
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027433.jpg,Basal cell carcinoma,0.3304500862668547,0.19792764717525696
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027436.jpg,"Melanoma, NOS",0.7338128546046592,0.5795453359902348
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027438.jpg,Nevus,0.8226026101759032,0.6986618258927855
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027448.jpg,Nevus,0.8505391332868681,0.7399461416367948
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027452.jpg,Solar or actinic keratosis,0.7272447250885569,0.5713939980638916
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027457.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027472.jpg,Nevus,0.8385979393599929,0.7220565278641504
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027478.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027479.jpg,Nevus,0.8331761576592915,0.7140547933850043
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027483.jpg,Nevus,0.858497134593755,0.7520761976258622
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027489.jpg,Nevus,0.8652937401551835,0.7625706940874036
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027501.jpg,Nevus,0.8427876823338736,0.7282913165266106
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027504.jpg,Pigmented benign keratosis,0.7206875451966401,0.5633397396317973
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027509.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027523.jpg,Nevus,0.8203848625760841,0.6954682392154349
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027530.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027533.jpg,Pigmented benign keratosis,0.4989783637025219,0.33242583027206446
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027534.jpg,Nevus,0.7290241239871462,0.5735939900560105
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027541.jpg,Nevus,0.9068710522261593,0.8296103163977169
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027542.jpg,Nevus,0.888414040159633,0.7992310736699271
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027566.jpg,Nevus,0.8376795287576941,0.7206958403325456
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027568.jpg,Nevus,0.4661522482694117,0.3039103768568086
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027570.jpg,Nevus,0.8679352762766924,0.7666834396377038
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027578.jpg,Nevus,0.7458201092168247,0.5946675709742848
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027606.jpg,Pigmented benign keratosis,0.7344878821492454,0.5803878696923436
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027610.jpg,Nevus,0.6152498826161046,0.4443039035652512
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027614.jpg,Nevus,0.8523865331344556,0.7427470640115119
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027623.jpg,Nevus,0.9073163453707905,0.8303559237176278
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027625.jpg,Nevus,0.5637605464041784,0.39252545596956473
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027626.jpg,Dermatofibroma,0.4031437817845585,0.25246091488129707
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027631.jpg,Basal cell carcinoma,0.43750232483168217,0.2800019045049477
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027634.jpg,Nevus,0.9357747684406811,0.8793014304590108
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027660.jpg,Nevus,0.8021801323950133,0.6697001394700139
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027664.jpg,Nevus,0.9149209959300934,0.8431837612730633
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027671.jpg,Nevus,0.44026089831578313,0.2822657313908374
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027672.jpg,unknown,0.7700277701089693,0.6260529720879875
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027683.jpg,Nevus,0.8584038764668107,0.7519330687722456
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027684.jpg,Nevus,0.7470426800416391,0.5962235649546828
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027693.jpg,"Melanoma, NOS",0.8667534173888874,0.7648409716725566
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027694.jpg,Nevus,0.896921444472956,0.8131074980824122
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027695.jpg,Nevus,0.734296456459765,0.5801488509749304
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027696.jpg,Nevus,0.836623377989575,0.7191337372275974
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027703.jpg,Nevus,0.6991216316808099,0.537422751201648
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027706.jpg,Pigmented benign keratosis,0.8425347521033502,0.7279136489276092
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027711.jpg,Nevus,0.8610530347766411,0.7560080153580987
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027716.jpg,Nevus,0.8898948039528212,0.8016310590397427
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027740.jpg,Nevus,0.706408328102609,0.5460829282137201
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027748.jpg,Nevus,0.8679255433613083,0.7666682507247066
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027753.jpg,"Squamous cell carcinoma, NOS",0.764247114042877,0.6184465541028842
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027754.jpg,Pigmented benign keratosis,0.3391461672750357,0.2041998883902976
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027755.jpg,Nevus,0.8685357465489643,0.7676210219632452
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027759.jpg,Basal cell carcinoma,0.7702173948338286,0.6263036992052385
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027763.jpg,Nevus,0.7981820326036668,0.6641455314009662
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027764.jpg,Nevus,0.6690290844834997,0.502662437386075
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027774.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027791.jpg,Nevus,0.8986937037681304,0.8160252119169932
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027797.jpg,"Melanoma, NOS",0.6968389214709896,0.5347296914803283
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027800.jpg,Nevus,0.850750599410516,0.7402662981369761
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027804.jpg,Nevus,0.8312522696164697,0.7112332695984703
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027822.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027824.jpg,Nevus,0.7822835000450572,0.6424184118996522
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027837.jpg,Nevus,0.955562129552346,0.9149056699205907
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027865.jpg,Basal cell carcinoma,0.8044558107509959,0.6728783578098647
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027877.jpg,Nevus,0.8148001786880176,0.6874791609283716
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027892.jpg,Nevus,0.6176386355757201,0.44679969468978303
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027893.jpg,Pigmented benign keratosis,0.4148339911623488,0.2616975060337892
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027897.jpg,Nevus,0.9547955305995123,0.9135011938354678
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027898.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027899.jpg,Nevus,0.9019897661127417,0.8214766477352854
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027900.jpg,"Melanoma, NOS",0.5694427075448724,0.3980565549860591
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027902.jpg,Nevus,0.8858157324076795,0.795035218296404
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027904.jpg,"Melanoma, NOS",0.8652301621772834,0.7624719421846821
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027908.jpg,Nevus,0.8078709647300483,0.677670739348371
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027917.jpg,Nevus,0.928562195993061,0.8666505816020724
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027922.jpg,Nevus,0.8910596410750001,0.8035235023268411
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027923.jpg,Nevus,0.8422046148878567,0.7274209464967606
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027930.jpg,"Squamous cell carcinoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027944.jpg,Nevus,0.7624361459460038,0.6160782277604707
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027949.jpg,Nevus,0.8995091229045105,0.8173708129944454
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027954.jpg,Pigmented benign keratosis,0.5856953826868166,0.4141225132952531
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027957.jpg,Pigmented benign keratosis,0.9029605263157895,0.823088455772114
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027963.jpg,Nevus,0.804447367139169,0.6728665430765783
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0027974.jpg,Nevus,0.835934969881469,0.7181170709993323
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028017.jpg,"Melanoma, NOS",0.7693020924696153,0.6250941744212091
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028021.jpg,Nevus,0.8666182742037928,0.7646305339844688
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028024.jpg,Nevus,0.7659227303349259,0.6206440627034607
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028026.jpg,"Melanoma, NOS",0.9011102386124596,0.8200187773836846
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028029.jpg,"Melanoma, NOS",0.909652076318743,0.8342768914050438
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028031.jpg,Nevus,0.8801899967994413,0.7860172656823452
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028035.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028045.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028064.jpg,Nevus,0.9002023523460225,0.81851634640816
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028072.jpg,Nevus,0.8375527678453977,0.7205082043104779
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028073.jpg,Nevus,0.8280520927641201,0.7065604944140718
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028088.jpg,Nevus,0.9047943544195609,0.8261410613346832
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028099.jpg,Nevus,0.8525488945154409,0.7429936582399445
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028101.jpg,Nevus,0.888866494349767,0.7999637215778173
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028102.jpg,Nevus,0.8828874983227821,0.7903299775064969
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028103.jpg,"Melanoma, NOS",0.4068761043394927,0.2553951424919167
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028121.jpg,Pigmented benign keratosis,0.32422228283495313,0.1934757095251557
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028134.jpg,Nevus,0.8710778786619983,0.7716013905632342
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028136.jpg,Nevus,0.8773666948268151,0.7815256244259265
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028139.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028154.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028164.jpg,Nevus,0.8460360493210975,0.7331563943772732
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028167.jpg,Nevus,0.6872281965900613,0.5234940260028276
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028168.jpg,Basal cell carcinoma,0.6849038577983503,0.5208013587901856
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028169.jpg,Nevus,0.8670400527133242,0.7652874709205716
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028176.jpg,Nevus,0.6488375884443575,0.4802069557998784
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028177.jpg,Nevus,0.8573992086722462,0.7503926263484463
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028201.jpg,Pigmented benign keratosis,0.05434113619861001,0.027929426483550856
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028208.jpg,Nevus,0.8517832434843754,0.741831399560127
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028209.jpg,Pigmented benign keratosis,0.016070445789763348,0.008100310696848646
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028221.jpg,Nevus,0.7591960896469242,0.611858234256283
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028225.jpg,"Melanoma, NOS",0.8943538075506888,0.8088969271168461
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028238.jpg,Basal cell carcinoma,0.17548939112397907,0.09618436323156723
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028239.jpg,Nevus,0.6160758289493289,0.4451658854123532
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028247.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028257.jpg,Nevus,0.8061662111506012,0.675275083248878
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028276.jpg,Nevus,0.7031315549194285,0.5421764694689171
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028282.jpg,Nevus,0.8917055464041586,0.8045745817016732
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028294.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028297.jpg,Nevus,0.8764196328542034,0.7800239826907537
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028301.jpg,Nevus,0.8563793103448276,0.7488315995778683
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028317.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028325.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028328.jpg,Nevus,0.7808159847544249,0.6404414550966275
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028338.jpg,Nevus,0.7784613961234214,0.6372794061955616
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028355.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028366.jpg,Nevus,0.8769334708245919,0.7808383991894631
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028385.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028397.jpg,Nevus,0.8053611345230679,0.6741461020536494
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028401.jpg,Nevus,0.9448805124953539,0.8955199137966762
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028406.jpg,unknown,0.8628543136526798,0.7587895939915097
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028409.jpg,Nevus,0.8079803166452717,0.6778246432738042
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028416.jpg,Nevus,0.8730190109057362,0.7746528285338401
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028417.jpg,Nevus,0.8306764624341558,0.7103906111078182
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028425.jpg,Nevus,0.9304701084625762,0.8699804613455425
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028426.jpg,Nevus,0.8808205714093701,0.7870235539609386
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028430.jpg,Nevus,0.8009440999865478,0.6679789490861618
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028433.jpg,Nevus,0.7749572110620665,0.6325960350608859
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028453.jpg,Nevus,0.8969380467773612,0.8131347873588799
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028458.jpg,Nevus,0.8098212988522446,0.680419921875
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028475.jpg,Nevus,0.8894212034383954,0.8008627629053231
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028476.jpg,Nevus,0.8844586351011084,0.7928514915995718
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028484.jpg,Nevus,0.9309650037868503,0.8708461435636947
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028496.jpg,Pigmented benign keratosis,0.5927714272644564,0.4212332230521404
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028498.jpg,Nevus,0.767757382282522,0.6230569948186528
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028502.jpg,Nevus,0.8607499474960384,0.755540845141234
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028505.jpg,"Melanoma, NOS",0.7496932712124007,0.5996074834687687
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028515.jpg,Nevus,0.9371377705533463,0.8817114246700045
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028523.jpg,Nevus,0.8568118861747671,0.7494933474314918
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028527.jpg,Nevus,0.8717419814864331,0.7726441710867847
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028531.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028539.jpg,Nevus,0.935823754789272,0.8793879387938794
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028546.jpg,Nevus,0.7992905960723246,0.6656819655594783
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028554.jpg,Nevus,0.7983020928871334,0.664311794305351
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028567.jpg,"Melanoma, NOS",0.5253780021343182,0.3562797807809273
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028573.jpg,Nevus,0.7572751401468716,0.6093666946007422
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028574.jpg,Nevus,0.7818584257940816,0.641845284940512
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028582.jpg,"Melanoma, NOS",0.8978310024286074,0.8146037535141707
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028586.jpg,Nevus,0.9161364997652696,0.8452508083968725
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028590.jpg,Nevus,0.7823313834660652,0.6424829981189408
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028593.jpg,Pigmented benign keratosis,0.5420229864811308,0.37176373938361545
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028595.jpg,Nevus,0.8756079737873919,0.7787390459684971
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028602.jpg,Nevus,0.6623579769367883,0.49516833765433216
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028607.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028612.jpg,Nevus,0.8149660699481069,0.687715388801078
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028627.jpg,Nevus,0.9116098507824821,0.8375763520442284
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028629.jpg,Nevus,0.8750206294942827,0.777810378070249
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028636.jpg,Nevus,0.9236888975335904,0.85819880090145
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028648.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028651.jpg,Dermatofibroma,0.7360198211988984,0.5823032936299848
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028662.jpg,Pigmented benign keratosis,0.6292874639639369,0.4590951402427244
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028670.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028671.jpg,Basal cell carcinoma,0.6861338684227059,0.5222250973156628
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028683.jpg,Nevus,0.7548496453010233,0.6062317233034183
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028687.jpg,Basal cell carcinoma,0.5268649446719128,0.3576487727763513
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028697.jpg,Nevus,0.8375084547746419,0.7204426201760324
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028698.jpg,Nevus,0.7794251545831351,0.6385721920370535
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028701.jpg,Pigmented benign keratosis,0.5758062825395717,0.4043033440467136
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028713.jpg,Nevus,0.9438065842443122,0.8935925656846054
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028722.jpg,Nevus,0.8774126572170093,0.781598565900296
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028723.jpg,Nevus,0.8626008430558406,0.7583976458830715
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028728.jpg,Basal cell carcinoma,0.9191274490002019,0.8503569159472287
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028734.jpg,Nevus,0.90031263603625,0.8186987188714553
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028743.jpg,Nevus,0.864712246351954,0.7616679062848642
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028759.jpg,Nevus,0.7509894642956687,0.6012675176292065
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028766.jpg,Nevus,0.7946668982888908,0.6592923542552425
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028768.jpg,Nevus,0.8724355001793926,0.7737344518368527
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028771.jpg,Nevus,0.8361074279910853,0.7183716505277956
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028773.jpg,"Melanoma, NOS",0.821890846583584,0.6976355664499938
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028776.jpg,Nevus,0.8410890475262608,0.7257581315725116
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028780.jpg,Nevus,0.7801751848280296,0.6395796963009321
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028781.jpg,Nevus,0.8642397185401567,0.7609349725008088
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028791.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028801.jpg,Nevus,0.7897082358734457,0.6524941004150053
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028802.jpg,Nevus,0.9200957204073682,0.8520159960422163
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028817.jpg,Nevus,0.8776956025551719,0.7820477265824122
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028830.jpg,Pigmented benign keratosis,0.6302824289731,0.4601550292594749
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028831.jpg,Nevus,0.8645108776084061,0.7613554903877484
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028832.jpg,Nevus,0.6712178938910919,0.5051376676471276
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028838.jpg,Nevus,0.8420763138043752,0.72722954357297
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028839.jpg,Nevus,0.8464332310730279,0.7337531332151372
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028842.jpg,Pigmented benign keratosis,0.4691043971880052,0.30642481193775734
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028846.jpg,Pigmented benign keratosis,0.4459870026880336,0.286990522897475
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028857.jpg,Nevus,0.8387508509189925,0.7222832857038177
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028862.jpg,Nevus,0.8376093379750168,0.7205919363769064
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028869.jpg,Nevus,0.8220905790177718,0.6979234263465283
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028870.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028872.jpg,"Squamous cell carcinoma, NOS",0.7306304234579662,0.5755852644966651
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028890.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028921.jpg,Nevus,0.7647935696977259,0.6191625552909152
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028922.jpg,Nevus,0.8083724470379298,0.67837676716062
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028928.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028941.jpg,Solar or actinic keratosis,0.384999750389166,0.2383899014764482
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028944.jpg,Nevus,0.7986227662022823,0.664756034769967
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028947.jpg,Nevus,0.8068679645600456,0.6762604142654856
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028951.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028952.jpg,Pigmented benign keratosis,0.6231782883478412,0.4526209044161858
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028964.jpg,Basal cell carcinoma,0.05907099375751231,0.030434391761638882
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028978.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028979.jpg,Nevus,0.894121085188252,0.8085162608787569
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028983.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0028988.jpg,Nevus,0.7618275209516085,0.6152838427947598
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029003.jpg,Pigmented benign keratosis,0.8416613340646616,0.7266107562636137
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029008.jpg,Nevus,0.8119673172267674,0.6834553703786892
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029012.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029017.jpg,"Melanoma, NOS",0.8665333333333334,0.7644982943183155
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029030.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029040.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029046.jpg,Nevus,0.8682352941176471,0.7671517671517671
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029047.jpg,Nevus,0.8827057898156698,0.7900388114156984
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029060.jpg,Pigmented benign keratosis,0.8089714855955633,0.6792209219273666
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029062.jpg,Pigmented benign keratosis,0.7757604770901979,0.6336672379652895
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029087.jpg,Nevus,0.9010656936653111,0.8199450035104142
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029090.jpg,Nevus,0.7686894100673857,0.6242855509830818
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029094.jpg,"Melanoma, NOS",0.7401623565961882,0.587506144519089
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029095.jpg,Nevus,0.7927148319581405,0.6566094349058177
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029097.jpg,Nevus,0.8743768514916664,0.7767935944195741
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029113.jpg,Pigmented benign keratosis,0.870894526034713,0.7713137046233889
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029115.jpg,Pigmented benign keratosis,0.09986170592433975,0.05255496730721824
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029121.jpg,Nevus,0.8678219972553428,0.7665066757625962
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029138.jpg,Nevus,0.8312188292939015,0.7111843090282977
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029139.jpg,Pigmented benign keratosis,0.6252660146372933,0.45482691291168187
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029144.jpg,Nevus,0.8830665715159547,0.7906170135085798
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029146.jpg,"Melanoma, NOS",0.716476887688387,0.5582111306106666
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029147.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029148.jpg,Nevus,0.8217611242455061,0.6974486593130661
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029159.jpg,Nevus,0.9008570991984663,0.8195996157929326
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029163.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029165.jpg,Nevus,0.8190686176254426,0.6935785007072136
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029170.jpg,"Melanoma, NOS",0.48377390040259255,0.3190644855216815
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029173.jpg,Nevus,0.8074523362111049,0.6770818146133573
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029174.jpg,Nevus,0.8902210439217143,0.8021606816798539
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029180.jpg,Nevus,0.8144013723018544,0.6869115342036325
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029182.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029186.jpg,Nevus,0.8946069122673757,0.8093111149287064
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029187.jpg,Nevus,0.820258491133153,0.6952866242038217
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029188.jpg,Nevus,0.8553795515326065,0.7473040977713875
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029206.jpg,Pigmented benign keratosis,0.7097365988583363,0.5500710926391775
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029211.jpg,Nevus,0.8572470243414233,0.7501595205625133
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029213.jpg,Pigmented benign keratosis,0.4530846206159526,0.2928955433854193
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029221.jpg,Nevus,0.6958478801267358,0.5335634313843368
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029235.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029236.jpg,Nevus,0.8649459579256027,0.7620306398317813
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029243.jpg,Pigmented benign keratosis,0.5915951612742111,0.42004624310254335
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029245.jpg,Nevus,0.8298323376373097,0.7091567852437418
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029247.jpg,Nevus,0.9034625044851095,0.8239230379084111
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029253.jpg,Nevus,0.8095838263285149,0.680084699984875
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029274.jpg,Nevus,0.9137931851458735,0.8412699797584979
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029275.jpg,Nevus,0.8511663230986221,0.7408960411000303
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029280.jpg,Nevus,0.8396058272912972,0.7235522609799128
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029293.jpg,Nevus,0.9459354065986101,0.8974169254145471
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029300.jpg,Nevus,0.8446348077728097,0.7310544003360638
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029308.jpg,Pigmented benign keratosis,9.747823798337021e-05,4.8741494609190694e-05
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029319.jpg,"Melanoma, NOS",0.7338180144321244,0.57955177280698
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029321.jpg,Nevus,0.8031755560592232,0.6710888636386901
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029336.jpg,Nevus,0.8604183502790881,0.7550300151725048
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029337.jpg,Basal cell carcinoma,0.3964605074794083,0.24724087515687873
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029340.jpg,Pigmented benign keratosis,0.8747385956828413,0.7773647903738936
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029344.jpg,Nevus,0.8232386696824998,0.6995799814907098
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029349.jpg,Nevus,0.7879646017699115,0.6501168224299065
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029354.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029366.jpg,Nevus,0.7822574129433627,0.6423832271762208
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029380.jpg,Nevus,0.8681097969203303,0.7669558359621451
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029424.jpg,Nevus,0.8803578458883742,0.786285013167345
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029447.jpg,Nevus,0.8804848987204061,0.7864877371587228
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029449.jpg,Nevus,0.8470737022775776,0.7347162641280288
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029451.jpg,Nevus,0.8642898217366303,0.7610126582278481
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029459.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029463.jpg,Nevus,0.8747707720520362,0.7774156148141667
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029467.jpg,Nevus,0.8871137770782913,0.797128905728847
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029468.jpg,Nevus,0.7523740268628625,0.603044536633867
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029469.jpg,Nevus,0.8746597616547562,0.7772402797405515
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029473.jpg,"Melanoma, NOS",0.5301095894718636,0.36064565472020027
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029493.jpg,Nevus,0.883663505247208,0.7915745023124874
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029506.jpg,Nevus,0.8530012790167742,0.7436811074083568
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029514.jpg,unknown,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029515.jpg,Basal cell carcinoma,0.3019995181883883,0.1778559673117303
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029518.jpg,Pigmented benign keratosis,0.3321720487739515,0.19916445729894755
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029519.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029528.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029544.jpg,Nevus,0.5121567055184857,0.34422758594140973
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029552.jpg,Nevus,0.7425945008750838,0.5905767879907381
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029555.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029574.jpg,"Melanoma, NOS",0.9033127752410972,0.823674020128832
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029580.jpg,Pigmented benign keratosis,0.7742222831300535,0.6316171949242552
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029581.jpg,Nevus,0.7890998085594272,0.6516637904075794
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029587.jpg,Nevus,0.873324726221762,0.775134367947137
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029588.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029613.jpg,Pigmented benign keratosis,0.009946663951566796,0.004998189632101758
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029622.jpg,Nevus,0.7928986286931413,0.656861675034563
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029626.jpg,Nevus,0.6515434612497805,0.48317720484610194
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029630.jpg,"Melanoma, NOS",0.6581970870811134,0.4905318663001755
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029650.jpg,Nevus,0.8743991640543365,0.7768288154474564
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029654.jpg,Nevus,0.7332711290084958,0.5788698322116428
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029659.jpg,Solar or actinic keratosis,0.587794676663963,0.41622465724419033
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029660.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029669.jpg,Basal cell carcinoma,0.7667385628334658,0.621716158250336
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029674.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029683.jpg,Pigmented benign keratosis,0.8974171430439384,0.8139226339156667
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029686.jpg,Nevus,0.8038601131704017,0.672045236532539
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029691.jpg,Nevus,0.8336190099474062,0.7147055868167203
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029693.jpg,Nevus,0.7492927387848579,0.5990952175786299
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029694.jpg,Nevus,0.7999223907186355,0.6665588829689509
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029697.jpg,Nevus,0.8312736584279671,0.7112645868063825
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029719.jpg,Nevus,0.8964722781218668,0.8123695131066835
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029720.jpg,Nevus,0.8145076098438906,0.687062706270627
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029723.jpg,Nevus,0.762752281356158,0.6164911600663264
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029736.jpg,Nevus,0.8543872814697463,0.7457906739773885
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029747.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029749.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029752.jpg,Nevus,0.8589463840399002,0.7527660155716432
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029753.jpg,Nevus,0.8532916353271842,0.7441226222943349
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029755.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029785.jpg,Nevus,0.9066537216828479,0.8292466345413859
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029794.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029797.jpg,Nevus,0.8664669893678936,0.7643950209131666
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029798.jpg,Nevus,0.775595336758937,0.6334468987613096
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029802.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029809.jpg,Nevus,0.7919232504986097,0.655523956425335
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029817.jpg,Nevus,0.769307923771314,0.6251018744906276
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029819.jpg,"Melanoma, NOS",0.6168635074804631,0.4459888888888889
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029820.jpg,Basal cell carcinoma,0.032953450370804875,0.016752755737792214
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029821.jpg,Nevus,0.8946106870229008,0.8093172934823143
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029834.jpg,Nevus,0.7814090880522909,0.6412398782814999
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029835.jpg,Nevus,0.9027519508664567,0.8227419056058717
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029839.jpg,"Melanoma, NOS",0.8529616950857439,0.7436209335219236
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029842.jpg,Nevus,0.9041398167543453,0.8250503399772375
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029844.jpg,Nevus,0.8995319377993699,0.8174084907112672
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029847.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029858.jpg,Nevus,0.8650940895838855,0.762260625875759
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029860.jpg,"Squamous cell carcinoma, NOS",0.4069656123152332,0.2554656794990445
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029869.jpg,Nevus,0.7901185123154503,0.6530544688534456
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029873.jpg,Nevus,0.8245266624906545,0.7014422498409916
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029879.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029883.jpg,Nevus,0.867069733240737,0.7653337179533408
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029898.jpg,Nevus,0.7529847250625507,0.6038295923041685
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029902.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029913.jpg,"Melanoma, NOS",0.9010184446426057,0.8198667577724633
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029923.jpg,Nevus,0.8839876132213202,0.792094804407065
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029933.jpg,"Melanoma, NOS",0.778752687167025,0.6376699289192473
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029940.jpg,Nevus,0.8433653684033047,0.7291545189504374
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029942.jpg,Nevus,0.8530661675657822,0.7437797573337429
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029951.jpg,Basal cell carcinoma,0.7782488920828842,0.6369946276616604
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029970.jpg,Nevus,0.8756612477394273,0.7788233270256322
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029976.jpg,Nevus,0.8984465271536782,0.8156177156177156
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0029983.jpg,Nevus,0.7798211157499942,0.6391039263307022
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030011.jpg,Dermatofibroma,0.5460147725697538,0.37552979374816137
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030016.jpg,Nevus,0.757178700864232,0.6092418124719605
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030019.jpg,Nevus,0.050072693553741714,0.025679261677195125
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030020.jpg,Nevus,0.8209047815989565,0.6962158516020236
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030022.jpg,Nevus,0.8915229668106182,0.8042773464105708
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030026.jpg,Pigmented benign keratosis,0.8207758026444969,0.696030326111987
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030032.jpg,"Melanoma, NOS",0.7530546150448991,0.603919485272416
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030036.jpg,Solar or actinic keratosis,0.6415135135135135,0.4722266433232532
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030051.jpg,Nevus,0.8810778383242514,0.7874344333342269
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030054.jpg,Nevus,0.8384581014663471,0.7218492096796755
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030056.jpg,Pigmented benign keratosis,0.8916635936600715,0.8045062749536686
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030062.jpg,Nevus,0.8488374584806601,0.7373741134421713
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030066.jpg,Nevus,0.8084587761024901,0.6784983682377652
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030071.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030075.jpg,Nevus,0.8666407788533548,0.7646655735297717
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030078.jpg,Nevus,0.7444626531853272,0.5929434557036842
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030081.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030082.jpg,Nevus,0.9305220906302619,0.8700713520849016
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030088.jpg,Pigmented benign keratosis,0.574386807389978,0.40290508699515254
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030092.jpg,Nevus,0.9379464285714286,0.8831441782261454
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030096.jpg,Basal cell carcinoma,0.9256067815586388,0.8615158451031839
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030113.jpg,Nevus,0.7923810010475485,0.6561514863006453
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030121.jpg,Nevus,0.8584624529105119,0.7520229668303804
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030122.jpg,"Melanoma, NOS",0.8427265857796661,0.7282000739189356
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030128.jpg,Nevus,0.8982494320676555,0.8152929149411744
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030129.jpg,"Melanoma, NOS",0.8541552867733125,0.7454372105693272
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030132.jpg,Nevus,0.660679737561602,0.4932948123690393
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030138.jpg,Basal cell carcinoma,0.8653666223469739,0.7626839112885725
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030140.jpg,Nevus,0.8395304038091084,0.7234402405412177
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030145.jpg,Basal cell carcinoma,0.7146045778808701,0.5559414368403133
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030147.jpg,Nevus,0.8835215295026194,0.7913466787308662
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030153.jpg,Nevus,0.7783450196304705,0.6371234367620182
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030156.jpg,Nevus,0.7773251278495276,0.6357578335460088
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030158.jpg,"Squamous cell carcinoma, NOS",0.7589484072992523,0.611536548329668
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030173.jpg,Pigmented benign keratosis,0.43013483999620167,0.27399476780232573
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030182.jpg,Nevus,0.9101604563143024,0.8351325308276635
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030184.jpg,Nevus,0.8490354921004342,0.7376730440192876
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030190.jpg,Nevus,0.8707035755478663,0.7710141967112655
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030193.jpg,Nevus,0.9126978252179964,0.8394150645389684
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030201.jpg,Nevus,0.8547928388746803,0.7464089187450869
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030210.jpg,Nevus,0.7971686466021015,0.662743487979563
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030212.jpg,Nevus,0.8735828201484289,0.7755411012672423
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030215.jpg,Nevus,0.8578826711526726,0.7511335740072203
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030217.jpg,Nevus,0.8571210371063358,0.749966588706983
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030218.jpg,Nevus,0.9154669164776649,0.8441115632032369
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030220.jpg,Nevus,0.6051740979990546,0.4338707053911912
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030249.jpg,Basal cell carcinoma,0.5962452730519944,0.42475032254981604
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030253.jpg,Nevus,0.8644238372510963,0.7612204849021966
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030263.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030264.jpg,Nevus,0.7962567685120961,0.6614839009544184
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030270.jpg,Nevus,0.8024470479598315,0.6700722891566265
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030273.jpg,Nevus,0.8131643804924196,0.6851533330536561
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030281.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030291.jpg,Nevus,0.8764901161913384,0.7801356524074945
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030293.jpg,Nevus,0.923689811704579,0.8582003791745662
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030310.jpg,Pigmented benign keratosis,0.773258085123006,0.630334771923515
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030323.jpg,Pigmented benign keratosis,0.5585678781838597,0.38750897092544945
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030342.jpg,Nevus,0.8590960464376242,0.7529959412930156
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030368.jpg,Nevus,0.89314354581284,0.8069190385385032
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030371.jpg,Nevus,0.9156204379562044,0.8443726440495423
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030377.jpg,Pigmented benign keratosis,0.5205325332833302,0.3518377693282636
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030390.jpg,"Melanoma, NOS",0.635172478203304,0.46538662802399067
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030403.jpg,Basal cell carcinoma,0.4345634103926355,0.2775988585405626
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030416.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030422.jpg,Nevus,0.7389605978260869,0.585993265993266
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030427.jpg,Dermatofibroma,0.39665109034267915,0.24738912906202942
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030430.jpg,Nevus,0.8332347723240686,0.7141409021794222
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030436.jpg,Pigmented benign keratosis,0.5728315849554213,0.40137630493842485
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030437.jpg,Nevus,0.8889206944424566,0.8000515264717248
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030449.jpg,Nevus,0.815809053301985,0.6889168132696657
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030461.jpg,Nevus,0.8336750902527076,0.7147880348652932
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030463.jpg,Solar or actinic keratosis,0.33372246954404033,0.20028024350344606
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030465.jpg,Pigmented benign keratosis,0.5750522054966697,0.4035601919697738
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030466.jpg,Nevus,0.8933713040853555,0.8072909254779185
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030470.jpg,Nevus,0.6514940328103386,0.4831228401369831
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030490.jpg,Nevus,0.8379663143670673,0.7211205016923812
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030496.jpg,Nevus,0.8220397807510951,0.6978502052261552
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030511.jpg,Basal cell carcinoma,0.6809066296092197,0.5161928980110798
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030513.jpg,Nevus,0.8715407550497627,0.7723280738314975
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030533.jpg,Pigmented benign keratosis,0.43691295107068584,0.2795192701327563
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030540.jpg,Nevus,0.8650301643436655,0.7621613695516698
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030542.jpg,Pigmented benign keratosis,0.8218521537095381,0.6975798124974187
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030548.jpg,Nevus,0.7669556256062076,0.6220016420603433
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030563.jpg,Nevus,0.8669932798612616,0.7652145962162493
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030572.jpg,Nevus,0.6971782320760149,0.5351294008442549
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030573.jpg,Nevus,0.7765110104638451,0.6346693898391627
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030575.jpg,"Melanoma, NOS",0.7917529174054678,0.6552905683043698
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030592.jpg,Nevus,0.9239175873395044,0.858593706642988
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030593.jpg,Nevus,0.7625670216121232,0.6162491504029517
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030595.jpg,Nevus,0.9231042615747472,0.857190003300231
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030600.jpg,Nevus,0.9029792880724558,0.8231196350758558
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030607.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030613.jpg,Nevus,0.8292585672621218,0.7083191421036754
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030622.jpg,Nevus,0.8404194876268745,0.724761651872645
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030624.jpg,Nevus,0.8611469364770848,0.756152803253848
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030627.jpg,Nevus,0.9307958955378475,0.8705502454146216
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030629.jpg,Nevus,0.9317185779735057,0.8721658532693254
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030641.jpg,Nevus,0.859732206739123,0.753973945261145
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030653.jpg,"Melanoma, NOS",0.8650611158174997,0.7622094263169119
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030659.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030664.jpg,Nevus,0.9009298998569385,0.8197201431825578
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030670.jpg,Nevus,0.918991101092867,0.8501235299930823
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030672.jpg,Nevus,0.8611017897091723,0.7560831880570629
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030687.jpg,Basal cell carcinoma,0.6587926201339448,0.4911937035417578
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030695.jpg,"Melanoma, NOS",0.681742566022042,0.5171543497121224
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030701.jpg,Nevus,0.7527382220293742,0.6035126188618778
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030718.jpg,Nevus,0.833091543028515,0.7139305041893896
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030719.jpg,Nevus,0.8659096062937185,0.763527855538807
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030722.jpg,unknown,0.9239834527292907,0.8587074753385094
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030736.jpg,Nevus,0.8486307200093927,0.737062152653852
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030740.jpg,Nevus,0.8235532466028971,0.7000344420389687
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030753.jpg,Nevus,0.8689161324413213,0.7682154766443465
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030772.jpg,Nevus,0.7961902543496968,0.6613920988981457
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030775.jpg,Nevus,0.8446643717728055,0.7310986964618249
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030778.jpg,Basal cell carcinoma,0.4280101659440873,0.2722728586862247
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030783.jpg,Pigmented benign keratosis,0.6926923026973676,0.5298617181912104
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030785.jpg,"Squamous cell carcinoma, NOS",0.5154476714449621,0.34720747900255133
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030789.jpg,Pigmented benign keratosis,0.8767556632656525,0.7805564956727747
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030803.jpg,"Squamous cell carcinoma, NOS",0.6751035111932443,0.5095518909566016
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030804.jpg,Nevus,0.8433729029726282,0.7291657831120912
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030812.jpg,Pigmented benign keratosis,0.01081839876468111,0.0054386179512029885
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030828.jpg,"Melanoma, NOS",0.7933518870132911,0.6574840489739611
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030833.jpg,Nevus,0.81442938783659,0.6869513966362851
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030834.jpg,Nevus,0.8591908352977569,0.7531415962300845
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030836.jpg,Nevus,0.8429534767525505,0.7285389652152076
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030837.jpg,Nevus,0.6387296669248644,0.46921588710595197
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030849.jpg,Pigmented benign keratosis,0.7030308653839781,0.542056743387433
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030850.jpg,Nevus,0.8135148743339068,0.6856511360622403
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030863.jpg,Nevus,0.8121016372601233,0.6836457248640518
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030869.jpg,Nevus,0.872226218803608,0.773405299313052
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030880.jpg,Nevus,0.8749803780862467,0.7777467708499441
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030882.jpg,unknown,0.6029955773309439,0.43163469459809345
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030906.jpg,Nevus,0.8228217417066055,0.6989780315000764
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030911.jpg,Nevus,0.7930028104057073,0.6570046867070659
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030913.jpg,Nevus,0.883038394085194,0.7905718418691521
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030927.jpg,Nevus,0.8694224567575491,0.7690073643812882
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030929.jpg,"Melanoma, NOS",0.2612268527824905,0.1502363049489933
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030935.jpg,Pigmented benign keratosis,0.44316945985889966,0.28466133495732543
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030948.jpg,Nevus,0.9183995119223143,0.8491115916141769
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030954.jpg,Basal cell carcinoma,0.07609800158067066,0.03955399061032864
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030957.jpg,Nevus,0.887019133530197,0.7969760849022316
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030974.jpg,Nevus,0.9096415951539626,0.8342592592592593
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030990.jpg,Nevus,0.8046233425818775,0.6731128114211067
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0030996.jpg,Nevus,0.32248913009960223,0.19224264705882352
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031001.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031004.jpg,Nevus,0.9003504760010936,0.8187613019891501
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031013.jpg,"Melanoma, NOS",0.8686528876337493,0.7678040436386782
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031018.jpg,Nevus,0.773390763340512,0.6305111197815061
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031020.jpg,Nevus,0.8612604861260487,0.7563279183981866
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031029.jpg,Pigmented benign keratosis,0.8190967741935484,0.6936188811188811
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031031.jpg,Nevus,0.8732278558804457,0.7749817569041655
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031039.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031051.jpg,Nevus,0.8986690994955457,0.8159846410228923
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031053.jpg,Nevus,0.9112300080543091,0.8369352708058124
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031056.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031058.jpg,Nevus,0.8294449167217657,0.7085911022647803
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031067.jpg,Nevus,0.8540024885939445,0.7452044878754976
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031068.jpg,Nevus,0.7889940939345645,0.6515196086020839
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031071.jpg,Nevus,0.7903182669162878,0.6533274375414548
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031078.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031083.jpg,Nevus,0.8919874060271156,0.8050336348874971
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031084.jpg,Nevus,0.8542446839688691,0.745573397754725
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031105.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031119.jpg,"Squamous cell carcinoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031124.jpg,Nevus,0.7582775611087037,0.610665908385896
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031129.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031136.jpg,Nevus,0.9256471611920818,0.861585810318296
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031145.jpg,Nevus,0.7134449144748942,0.5545389563974268
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031153.jpg,Nevus,0.9014367220482835,0.8205596711088161
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031154.jpg,Basal cell carcinoma,0.4613412011250207,0.29983333632013764
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031156.jpg,Nevus,0.8512181107791312,0.7409745215921254
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031162.jpg,Nevus,0.7904611320536429,0.6535227209322716
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031169.jpg,Basal cell carcinoma,0.7296768093391007,0.5744024943443555
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031174.jpg,Nevus,0.9041570855856398,0.8250791000175778
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031178.jpg,Nevus,0.8015011149585743,0.6687541598596236
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031181.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031189.jpg,"Melanoma, NOS",0.18930144172232907,0.1045460829782688
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031203.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031212.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031214.jpg,Nevus,0.8165476217300196,0.6899708317149885
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031217.jpg,unknown,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031231.jpg,Nevus,0.8291297297937058,0.7081311661005985
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031236.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031241.jpg,Nevus,0.8612110695040643,0.7562517042811543
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031245.jpg,Basal cell carcinoma,0.5273912735347618,0.35813401350722684
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031259.jpg,Nevus,0.8909174885212052,0.8032923423644114
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031273.jpg,Nevus,0.8727962815258945,0.7743021666991997
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031279.jpg,Nevus,0.8654144442554214,0.7627582070595706
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031287.jpg,Pigmented benign keratosis,0.8657869860119449,0.7633371997449705
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031290.jpg,Nevus,0.8532704041235193,0.7440903306165552
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031292.jpg,Solar or actinic keratosis,0.5204446088906676,0.3517574347118236
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031312.jpg,Nevus,0.8777210792030834,0.7820881805209567
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031320.jpg,Nevus,0.7262132613942922,0.5701215434140947
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031324.jpg,Nevus,0.7467747628753287,0.5958823208736894
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031327.jpg,Nevus,0.8074816278519048,0.6771230085096132
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031328.jpg,Nevus,0.8128675896528392,0.6847320337376074
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031337.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031341.jpg,Nevus,0.8738579092830434,0.7759748227923025
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031349.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031354.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031356.jpg,Nevus,0.9644558307239776,0.9313517079607095
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031357.jpg,Nevus,0.8547130556272684,0.7462872599978785
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031359.jpg,Nevus,0.9521134672096616,0.9086035915304208
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031368.jpg,"Melanoma, NOS",0.5004656360588564,0.3337473605763259
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031372.jpg,Dermatofibroma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031375.jpg,Nevus,0.8955758661524914,0.8108984933465303
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031378.jpg,Basal cell carcinoma,0.750394048294559,0.6005045408678102
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031380.jpg,Nevus,0.8694463567701318,0.7690447613668455
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031392.jpg,Nevus,0.855364602791835,0.7472812782813821
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031393.jpg,Nevus,0.7956007811696988,0.6605789581484263
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031395.jpg,Nevus,0.8311688311688312,0.7111111111111111
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031401.jpg,"Melanoma, NOS",0.8379360051590388,0.7210756110499041
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031403.jpg,Nevus,0.8127899477833948,0.6846218546295647
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031408.jpg,"Melanoma, NOS",0.4757802256062636,0.31214673474204646
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031426.jpg,Nevus,0.8022724304557921,0.6698288081997601
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031435.jpg,Nevus,0.8073866134541888,0.6769893936815836
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031442.jpg,Basal cell carcinoma,0.8272547536252154,0.7054002190010517
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031446.jpg,Nevus,0.9022384478797434,0.8218892765347149
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031451.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031454.jpg,Nevus,0.9295854162682912,0.8684349320312367
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031464.jpg,Pigmented benign keratosis,0.3145786692934539,0.18664690161573977
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031475.jpg,Nevus,0.5937832722110493,0.42225587313605484
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031476.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031480.jpg,Nevus,0.8898868854294993,0.8016182078650552
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031490.jpg,Nevus,0.7944164793729219,0.6589476927817579
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031491.jpg,Nevus,0.8244032047928271,0.7012635694090544
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031519.jpg,Pigmented benign keratosis,0.637119694968911,0.4674803008136341
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031524.jpg,Nevus,0.6945334529607793,0.5320193416950983
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031532.jpg,Nevus,0.8739586835518697,0.7761337623992304
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031537.jpg,Pigmented benign keratosis,0.6207339538491371,0.45004657047958807
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031539.jpg,Basal cell carcinoma,0.5129482630183511,0.3449431181590968
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031550.jpg,"Melanoma, NOS",0.7958030480656506,0.6608578827469382
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031551.jpg,Nevus,0.8837118870520669,0.7916521521655636
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031555.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031574.jpg,Nevus,0.8379682251016645,0.7211233317393384
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031579.jpg,Nevus,0.850539936697077,0.7399473577647298
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031587.jpg,Nevus,0.7168512341561041,0.5586657239113255
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031596.jpg,Nevus,0.8174608178138673,0.69127588339411
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031605.jpg,Nevus,0.7712725657705671,0.6277002891648239
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031606.jpg,Nevus,0.8548604931162644,0.7465120956682331
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031625.jpg,Nevus,0.8363739174429332,0.7187651858103787
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031628.jpg,Nevus,0.8151300381159398,0.6879489432070695
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031639.jpg,Pigmented benign keratosis,0.8557145820369219,0.7478156835732154
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031647.jpg,Nevus,0.8319390434645353,0.7122394073782877
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031655.jpg,Nevus,0.8021785030684532,0.6696978682745214
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031661.jpg,Nevus,0.8395878029050751,0.7235254894829363
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031666.jpg,"Melanoma, NOS",0.6595388968129633,0.4920238977802974
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031676.jpg,Nevus,0.8597121309919841,0.7539430650436398
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031682.jpg,Nevus,0.7808050497925807,0.6404267419740739
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031686.jpg,Pigmented benign keratosis,0.17525214044965584,0.09604183916831206
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031690.jpg,Nevus,0.9063760217983651,0.8287821407215468
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031697.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031700.jpg,Nevus,0.6233089089715879,0.45275872927017
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031705.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031720.jpg,Nevus,0.846136233543217,0.7333068756821113
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031721.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031729.jpg,Nevus,0.7730513728963685,0.6300600985399484
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031748.jpg,Nevus,0.8952196225805148,0.8103145574250182
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031749.jpg,Basal cell carcinoma,0.7476060443240617,0.596941594085358
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031760.jpg,Nevus,0.9066324446545796,0.8292110372418662
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031767.jpg,Nevus,0.5648478251009208,0.3935804404439837
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031770.jpg,Pigmented benign keratosis,0.7908557831222911,0.6540624121450661
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031772.jpg,Nevus,0.8787304431732028,0.7836924117158927
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031791.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031811.jpg,Nevus,0.6690013660885874,0.5026311440475258
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031812.jpg,Pigmented benign keratosis,0.6057621215361584,0.4344754441785655
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031817.jpg,Nevus,0.8985064381483819,0.8157164683177871
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031821.jpg,"Melanoma, NOS",0.9239735859890899,0.8586904317199424
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031823.jpg,Solar or actinic keratosis,0.24867944984430745,0.14199539303196085
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031824.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031833.jpg,Nevus,0.8969356530234028,0.813130852684909
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031838.jpg,Nevus,0.7816226326864625,0.6415275379005949
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031851.jpg,Pigmented benign keratosis,0.5369340746624305,0.36699239956568946
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031858.jpg,Nevus,0.629495497240244,0.459316620976175
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031870.jpg,Nevus,0.9222927050294517,0.8557914652091655
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031876.jpg,Pigmented benign keratosis,0.8193221427261053,0.6939421601569328
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031880.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031885.jpg,Nevus,0.8830920947987911,0.7906579322130447
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031902.jpg,Nevus,0.9011407749648718,0.8200693541395752
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031903.jpg,Pigmented benign keratosis,0.6982254409256838,0.5363643313341349
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031906.jpg,Nevus,0.9419832325424249,0.8903292098158521
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031912.jpg,Nevus,0.8949572067910276,0.8098846599344177
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031925.jpg,Basal cell carcinoma,0.16276703004369045,0.08859357125926232
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031932.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031937.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031943.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031944.jpg,Nevus,0.8783195724473418,0.7830390464810963
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031946.jpg,Nevus,0.7957847207725435,0.6608326056808259
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031950.jpg,unknown,0.9473342530228029,0.8999383287079864
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031952.jpg,Nevus,0.7276394360613494,0.5718814750190843
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031954.jpg,Nevus,0.9284634543124919,0.866478570468897
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031956.jpg,Nevus,0.9248353003120625,0.8601801199206899
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031960.jpg,Nevus,0.8600115492800328,0.7544037386842707
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031962.jpg,Nevus,0.8951508727298424,0.8102019095960785
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031971.jpg,Basal cell carcinoma,0.7769559554429142,0.635264084642415
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031977.jpg,"Melanoma, NOS",0.6433001586614742,0.47416542632362324
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031986.jpg,Basal cell carcinoma,0.5748825606754467,0.4033931133057479
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0031988.jpg,Nevus,0.8223990822399082,0.698368241597662
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032000.jpg,Nevus,0.8787627466872749,0.7837438009582247
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032007.jpg,Nevus,0.8297076880784385,0.7089747404356609
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032031.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032035.jpg,Nevus,0.6683057502476973,0.5018462386332323
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032040.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032050.jpg,Nevus,0.8596153985651799,0.7537942878951721
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032052.jpg,Nevus,0.7912284087619416,0.6545723067097753
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032063.jpg,Pigmented benign keratosis,0.7693792805013023,0.6251961049499595
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032072.jpg,"Melanoma, NOS",0.5942713078983606,0.422749646668941
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032075.jpg,Nevus,0.727433161404179,0.571626683441512
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032076.jpg,unknown,0.7953583759507801,0.6602448064821999
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032083.jpg,Nevus,0.8564491094343102,0.7489383432779659
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032085.jpg,Nevus,0.9353688256622615,0.8785848547447564
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032088.jpg,Nevus,0.9523017601695414,0.9089466069196084
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032093.jpg,Nevus,0.8642051598949483,0.7608813928182807
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032106.jpg,Nevus,0.8852506195539211,0.7941252402398096
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032118.jpg,Nevus,0.8337646333949477,0.7149196956889264
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032127.jpg,Nevus,0.7359129027512138,0.582169459962756
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032143.jpg,Nevus,0.853829215349774,0.7449406552535142
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032144.jpg,Nevus,0.8299509034168837,0.7093299809730905
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032150.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032151.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032168.jpg,Pigmented benign keratosis,0.8269045079719678,0.7048910456065481
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032178.jpg,Nevus,0.7225363627073611,0.5656022931804546
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032182.jpg,"Melanoma, NOS",0.7988554104859779,0.6650784738656578
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032184.jpg,Nevus,0.7984959563906933,0.6645803321577004
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032185.jpg,Basal cell carcinoma,0.9381512803832278,0.8835074743244147
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032189.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032190.jpg,"Melanoma, NOS",0.2970954106886477,0.17446392038252237
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032199.jpg,Solar or actinic keratosis,0.692815170940171,0.5300055168468155
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032205.jpg,Nevus,0.9054725038258743,0.8272725052508182
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032206.jpg,Solar or actinic keratosis,0.9092577068471916,0.8336136890951276
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032210.jpg,Nevus,0.8940718046342842,0.8084356727505501
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032215.jpg,Pigmented benign keratosis,0.9056573006006344,0.8275810686156247
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032216.jpg,Nevus,0.8417701632241313,0.7267729914188215
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032218.jpg,Nevus,0.884273296947645,0.7925536733399764
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032219.jpg,"Melanoma, NOS",0.7645256249396777,0.618811397769662
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032236.jpg,Nevus,0.8407649932439455,0.7252757105711468
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032244.jpg,"Melanoma, NOS",0.6671243635153199,0.5005150857695849
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032250.jpg,Nevus,0.7385739258297518,0.5855071025986024
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032264.jpg,Nevus,0.6513689215432101,0.48298525219258476
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032266.jpg,Nevus,0.8568858723040513,0.7496065804305851
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032268.jpg,Nevus,0.8010217534607779,0.6680869780355719
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032275.jpg,Nevus,0.7214153281836274,0.564229608007717
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032276.jpg,Nevus,0.8385495195016829,0.7219847368283024
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032280.jpg,Pigmented benign keratosis,0.435585080774039,0.2784332183367039
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032298.jpg,Nevus,0.8657335406946605,0.7632541133455211
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032304.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032309.jpg,Nevus,0.7859970151190708,0.6474424073975092
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032311.jpg,Nevus,0.8163413799007019,0.6896763695534261
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032316.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032318.jpg,Basal cell carcinoma,0.5055401582574467,0.338276174532721
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032320.jpg,Nevus,0.796663932184851,0.6620460846248238
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032321.jpg,Nevus,0.8685238912901889,0.7676025013736623
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032324.jpg,Nevus,0.9043560173555606,0.825410472453664
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032327.jpg,Nevus,0.8353293140918969,0.7172236102435977
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032346.jpg,Nevus,0.6711091592996391,0.5050145119112618
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032348.jpg,Pigmented benign keratosis,0.6807720016683729,0.5160381696941826
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032351.jpg,Nevus,0.8721834094660473,0.7733379849050824
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032353.jpg,Nevus,0.8267272859181156,0.7046335229614973
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032366.jpg,Nevus,0.8943599833288902,0.8089070310802
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032369.jpg,Nevus,0.8629004771642809,0.7588609966279506
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032378.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032382.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032385.jpg,Nevus,0.8017856942054897,0.6691504936371485
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032387.jpg,Nevus,0.8398527412026136,0.7239190842662581
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032389.jpg,"Melanoma, NOS",0.2712977581307231,0.15693723971651932
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032395.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032398.jpg,Nevus,0.7926274509803921,0.6564895413797583
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032403.jpg,Nevus,0.8759904498283062,0.779344312238715
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032404.jpg,Solar or actinic keratosis,0.6444376276935009,0.4754024166346441
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032410.jpg,Dermatofibroma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032418.jpg,Nevus,0.8509624441760214,0.7405871460535453
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032419.jpg,Nevus,0.8092216582064298,0.6795737122557727
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032421.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032425.jpg,"Melanoma, NOS",0.8600481554733855,0.7544600761890393
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032426.jpg,Nevus,0.8574244150968694,0.7504312418592098
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032429.jpg,Basal cell carcinoma,0.542406118246887,0.37212431050719763
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032439.jpg,Basal cell carcinoma,0.22858357850156646,0.1290400019596796
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032448.jpg,Nevus,0.8506888572172927,0.7401728092164915
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032452.jpg,Nevus,0.7574867383815542,0.6096407674513539
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032455.jpg,"Squamous cell carcinoma, NOS",0.5583905873538851,0.3873383334317605
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032501.jpg,Nevus,0.8776146873823515,0.7819192549264224
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032518.jpg,Nevus,0.8903952857316431,0.8024436759163784
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032524.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032530.jpg,Nevus,0.973937494580634,0.9491989907404054
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032543.jpg,Nevus,0.9049408037690636,0.8263852829908761
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032544.jpg,"Melanoma, NOS",0.9251668597557849,0.860753939486436
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032546.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032547.jpg,"Melanoma, NOS",0.9071953989831608,0.83015334867645
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032551.jpg,Nevus,0.8678530274771618,0.766555092704322
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032562.jpg,Nevus,0.742597917466486,0.5905811098787433
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032572.jpg,Nevus,0.8580094633396692,0.7513279977335505
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032586.jpg,"Melanoma, NOS",0.48883859911236105,0.32348536617281437
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032593.jpg,Nevus,0.8949194443273918,0.8098228131275897
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032601.jpg,Nevus,0.7000762302718879,0.5385517570913514
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032602.jpg,"Melanoma, NOS",0.9021548734467395,0.8217505835992547
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032606.jpg,Nevus,0.8159054804035514,0.6890543507300584
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032608.jpg,Nevus,0.7874048551020231,0.6493551111556465
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032616.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032617.jpg,"Melanoma, NOS",0.7131124427211843,0.5541373359993427
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032625.jpg,Nevus,0.8685433252723963,0.7676328618428953
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032650.jpg,Nevus,0.8157961211372758,0.6888983693591202
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032668.jpg,Nevus,0.922736143637783,0.8565553723799344
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032670.jpg,Nevus,0.8874828060522696,0.7977250247279921
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032678.jpg,Nevus,0.8411592900471804,0.7258627374951532
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032685.jpg,"Melanoma, NOS",0.6935164212910532,0.5308267417921768
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032698.jpg,"Melanoma, NOS",0.7321101483874951,0.577424093628004
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032706.jpg,Nevus,0.8320881245343054,0.7124579705146995
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032717.jpg,Nevus,0.8605002018656637,0.7551560810054824
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032721.jpg,Nevus,0.7663515101957378,0.6212073508210847
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032722.jpg,"Melanoma, NOS",0.8484838070362352,0.736840534436961
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032724.jpg,"Melanoma, NOS",0.8792255714764939,0.7844803995347882
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032731.jpg,Nevus,0.8612655187774787,0.7563356805116168
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032735.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032739.jpg,Nevus,0.8712036434612882,0.7717987734587541
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032746.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032767.jpg,Nevus,0.8794380102525157,0.7848187055235514
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032769.jpg,Nevus,0.8816589202717197,0.7883631713554987
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032775.jpg,unknown,0.8625964928721198,0.7583909206068034
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032780.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032786.jpg,Nevus,0.8970651519063603,0.8133437378072571
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032789.jpg,Nevus,0.8175378602833415,0.6913860772567652
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032802.jpg,Nevus,0.8638485080336649,0.7603286305936227
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032803.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032804.jpg,Pigmented benign keratosis,0.8256133671742809,0.7030166591625394
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032812.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032823.jpg,"Melanoma, NOS",0.9434701162831796,0.8929895224204145
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032825.jpg,Nevus,0.936907674279958,0.8813041460396039
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032833.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032839.jpg,unknown,0.9522955028573006,0.9089352059234276
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032840.jpg,"Melanoma, NOS",0.7942293490874565,0.6586902314186972
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032844.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032847.jpg,"Melanoma, NOS",0.8666390666963897,0.7646629076672349
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032851.jpg,Nevus,0.8272512792229678,0.7053951665578053
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032853.jpg,Nevus,0.6570184632750141,0.48922374977486943
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032854.jpg,Solar or actinic keratosis,0.45126480645344114,0.29137634912270427
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032861.jpg,Nevus,0.8634592369189525,0.759725708894243
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032873.jpg,"Melanoma, NOS",0.931406062526883,0.8716183293434739
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032874.jpg,Nevus,0.8818112410809384,0.7886067840043158
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032876.jpg,Pigmented benign keratosis,0.8613118563298742,0.7564071524919587
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032878.jpg,Nevus,0.6165196542091023,0.44562949960568826
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032885.jpg,Nevus,0.8673993347741451,0.7658474530395712
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032891.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032892.jpg,"Melanoma, NOS",0.6782667465036727,0.513164622823464
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032897.jpg,"Squamous cell carcinoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032903.jpg,"Melanoma, NOS",0.4100458647728954,0.25789792025310565
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032908.jpg,Nevus,0.8298131454838517,0.7091287534818231
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032914.jpg,Nevus,0.8662511224974909,0.7640590784140148
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032916.jpg,Nevus,0.8949671212547655,0.8099008983977031
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032924.jpg,Nevus,0.8933361790152846,0.8072335627818656
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032926.jpg,Nevus,0.7449004031775178,0.5934990378957747
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032931.jpg,Nevus,0.9055836442052306,0.8274580687782142
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032932.jpg,unknown,0.9432069805769289,0.8925181783390739
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032933.jpg,Nevus,0.896722110098128,0.812779915473412
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032934.jpg,Nevus,0.7248598833465311,0.5684550849587288
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032937.jpg,Nevus,0.9735274795879325,0.9484204011590289
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032939.jpg,Nevus,0.8508169873357586,0.740366832749505
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032953.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032956.jpg,Nevus,0.8755023091225335,0.7785719047936529
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032979.jpg,Nevus,0.9441471571906355,0.8942033576179917
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0032991.jpg,Basal cell carcinoma,0.43285011358889985,0.27620211528085653
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033006.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033008.jpg,Nevus,0.8630443456452348,0.7590835599784426
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033017.jpg,"Melanoma, NOS",0.5478446325857946,0.3772630979296103
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033026.jpg,Nevus,0.8679474919586195,0.7667025034556904
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033027.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033028.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033029.jpg,"Melanoma, NOS",0.8849427871378414,0.7936299383834723
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033031.jpg,unknown,0.7994865465317206,0.6659538418515899
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033038.jpg,"Melanoma, NOS",0.6025330424096507,0.43116085080723315
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033039.jpg,Nevus,0.8569717727931402,0.749738066300658
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033040.jpg,Nevus,0.7873036298321806,0.6492174374392077
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033042.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033049.jpg,Nevus,0.7731228984667857,0.6301551292306482
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033050.jpg,"Melanoma, NOS",0.46578152547419965,0.3035953048461136
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033051.jpg,"Melanoma, NOS",0.9558047708657392,0.9153506396099838
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033054.jpg,Basal cell carcinoma,0.8357155257218911,0.71779324055666
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033058.jpg,Nevus,0.8871290006175755,0.7971534895867337
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033059.jpg,Nevus,0.9144450084193395,0.8423755733349166
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033061.jpg,"Melanoma, NOS",0.9317325559193216,0.8721903499747153
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033069.jpg,Nevus,0.8114357788522177,0.6827025114962858
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033072.jpg,Nevus,0.9081120445265156,0.8316897718069649
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033074.jpg,"Melanoma, NOS",0.8486721635953725,0.7371246805302738
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033089.jpg,"Melanoma, NOS",0.8268493000173965,0.7048108141858141
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033096.jpg,Nevus,0.4921063942941652,0.32635352549546326
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033105.jpg,Nevus,0.8822922044398555,0.7893764434180138
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033108.jpg,Nevus,0.9046795398909273,0.8259496401636091
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033113.jpg,Nevus,0.9170536170000871,0.8468135000919624
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033115.jpg,Nevus,0.8565923282783229,0.7491574085632255
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033116.jpg,Nevus,0.9085069901203879,0.8323525500365716
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033128.jpg,Nevus,0.864225110569546,0.7609123239226749
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033129.jpg,"Melanoma, NOS",0.9064197468482352,0.8288552616379808
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033132.jpg,Nevus,0.8678035470668486,0.7664778889022774
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033137.jpg,Nevus,0.9241033304867634,0.8589145748586169
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033150.jpg,Nevus,0.8980870927727361,0.8150254769522455
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033151.jpg,Solar or actinic keratosis,0.534974750259113,0.3651641842717263
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033152.jpg,"Melanoma, NOS",0.901376421304608,0.8204597450702691
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033175.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033187.jpg,Nevus,0.8943430110745286,0.8088792636708175
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033194.jpg,Nevus,0.6862670230367824,0.522379383840341
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033197.jpg,Nevus,0.7189352721594652,0.5612013636277068
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033201.jpg,Pigmented benign keratosis,0.43991491865664084,0.28198136365603765
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033204.jpg,"Melanoma, NOS",0.9349743462557935,0.8778890376666473
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033218.jpg,Basal cell carcinoma,0.814831247028997,0.6875233969731002
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033222.jpg,Nevus,0.6929270981451008,0.5301365342068914
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033249.jpg,Nevus,0.9627261343351184,0.92813110038015
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033266.jpg,Nevus,0.7644360574829439,0.6186940482624121
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033276.jpg,Nevus,0.86930118941625,0.768817638507511
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033286.jpg,"Melanoma, NOS",0.6889520711697692,0.5254972423353582
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033291.jpg,Nevus,0.8647085832352857,0.7616622221098795
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033296.jpg,Nevus,0.8546701502286087,0.7462218420302252
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033298.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033309.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033312.jpg,"Melanoma, NOS",0.8830234323956844,0.7905478574985574
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033316.jpg,Nevus,0.9139227320077902,0.841489605704873
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033317.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033323.jpg,"Melanoma, NOS",0.6589722811449817,0.4913934826847713
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033347.jpg,Nevus,0.8990000323614122,0.8165304802774676
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033356.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033358.jpg,Solar or actinic keratosis,0.6426615879062016,0.4734718933613961
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033362.jpg,"Melanoma, NOS",0.8572906763931734,0.7502263775071308
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033363.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033367.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033376.jpg,Nevus,0.8815585813948271,0.7882027317034036
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033377.jpg,"Melanoma, NOS",0.9213741555268076,0.8542110874200426
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033392.jpg,"Melanoma, NOS",0.9230319221544042,0.8570652567538205
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033401.jpg,Pigmented benign keratosis,0.9696176756485325,0.9410270855129615
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033404.jpg,Nevus,0.4048769496532559,0.253821766016888
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033409.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033418.jpg,Nevus,0.5663867570637023,0.3950763986412685
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033431.jpg,"Melanoma, NOS",0.822251340083383,0.6981551905493972
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033432.jpg,"Melanoma, NOS",0.8610052066281538,0.7559342778725614
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033433.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033434.jpg,Nevus,0.8276730581735456,0.7060087324138887
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033441.jpg,Nevus,0.8898200376040827,0.8015097261201974
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033443.jpg,Nevus,0.9115550433260767,0.8374838228950154
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033448.jpg,Nevus,0.8524161038689074,0.7427919708029197
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033458.jpg,unknown,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033464.jpg,Nevus,0.9245873630899716,0.8597512539433967
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033478.jpg,Nevus,0.47451063379536557,0.31105469779571904
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033482.jpg,Pigmented benign keratosis,0.32129533130937815,0.19139479224775513
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033484.jpg,Nevus,0.8050347406928497,0.673688824359308
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033485.jpg,"Melanoma, NOS",0.7928640885630938,0.6568142667707675
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033503.jpg,Nevus,0.9098397823458283,0.8345927209705373
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033505.jpg,Pigmented benign keratosis,0.6964014191586416,0.5342146189735615
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033510.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033519.jpg,Nevus,0.839552445340608,0.7234729755512551
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033526.jpg,"Melanoma, NOS",0.4748332592263228,0.31133203113611846
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033531.jpg,Pigmented benign keratosis,0.8675956893348198,0.7661536442096282
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033537.jpg,Nevus,0.5676600658298068,0.39631658120226393
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033540.jpg,Nevus,0.6054099911900023,0.4341132428638278
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033541.jpg,Nevus,0.8830215486620886,0.7905448378206488
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033543.jpg,Nevus,0.8994007986540108,0.8171919419476947
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033544.jpg,Nevus,0.862630683199611,0.758443779392903
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033546.jpg,"Melanoma, NOS",0.7765226450653775,0.6346849346524044
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033547.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033548.jpg,Nevus,0.9114057993275647,0.8372319076884485
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033553.jpg,Pigmented benign keratosis,0.9612239546809925,0.9253428195735888
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033554.jpg,Dermatofibroma,0.6585193649378037,0.49088995228564897
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033555.jpg,Nevus,0.8698183614598128,0.7696270509077853
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033561.jpg,Nevus,0.9163079387326059,0.8455427251732102
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033562.jpg,"Melanoma, NOS",0.8028760985098475,0.6706708449396471
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033570.jpg,"Melanoma, NOS",0.804609432122837,0.6730933418286078
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033581.jpg,Pigmented benign keratosis,0.9177930889391469,0.8480754276827371
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033599.jpg,Nevus,0.8399757759737522,0.724101926991092
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033602.jpg,Nevus,0.8678748239996367,0.7665891037470914
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033619.jpg,"Melanoma, NOS",0.8365883261613153,0.7190819423368741
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033622.jpg,Nevus,0.8668209281398638,0.7649461145774249
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033629.jpg,Pigmented benign keratosis,0.8606997111284332,0.7554634362297259
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033634.jpg,Nevus,0.8977431808412892,0.8144591761532353
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033644.jpg,"Melanoma, NOS",0.8717247664616086,0.7726171243941842
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033648.jpg,Nevus,0.9003749496451923,0.8188017809840501
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033652.jpg,Nevus,0.8684209033619403,0.7674416273171123
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033654.jpg,"Melanoma, NOS",0.8754139325112245,0.7784321341149479
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033659.jpg,Pigmented benign keratosis,0.4701738676218193,0.3073381070376368
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033666.jpg,Basal cell carcinoma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033678.jpg,"Melanoma, NOS",0.9067701260911736,0.8294414081907872
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033687.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033690.jpg,Nevus,0.889686132346588,0.8012924617674922
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033698.jpg,Nevus,0.8624068992551941,0.7580978635423845
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033701.jpg,Pigmented benign keratosis,0.8843517502134407,0.7926797271296134
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033728.jpg,"Melanoma, NOS",0.8261481386721249,0.703792502179599
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033729.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033741.jpg,Nevus,0.900697755315013,0.8193358647904102
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033744.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033756.jpg,Nevus,0.9131548141644718,0.8401884887243353
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033761.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033766.jpg,Nevus,0.8822459304306797,0.7893023648490193
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033774.jpg,Nevus,0.8709242409187048,0.7713603218506412
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033775.jpg,Nevus,0.9237243556023146,0.8582600195503421
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033781.jpg,Nevus,0.8250594756023486,0.7022138214403033
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033787.jpg,Nevus,0.7981885910452122,0.6641546128600948
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033788.jpg,Nevus,0.9386007629250872,0.88430510418658
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033793.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033795.jpg,Nevus,0.8893634904340997,0.8007691830531605
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033796.jpg,Nevus,0.89179989138929,0.8047282115026055
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033808.jpg,Dermatofibroma,0.8333782052851001,0.7143516511182287
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033810.jpg,Dermatofibroma,0.6734256783301862,0.5076426305934503
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033811.jpg,Solar or actinic keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033818.jpg,Nevus,0.8298895779761004,0.7092403950566213
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033819.jpg,"Melanoma, NOS",0.9274019620184117,0.8646314175285963
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033821.jpg,Nevus,0.8664376972901332,0.7643494276572607
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033825.jpg,Nevus,0.8020041722545075,0.6694548959855717
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033829.jpg,Pigmented benign keratosis,0.679922981595469,0.5150631153455245
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033833.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033834.jpg,"Melanoma, NOS",0.8637690735272863,0.7602055650859186
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033838.jpg,Nevus,0.8721424513702521,0.7732735862164791
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033840.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033847.jpg,Dermatofibroma,0.855009746588694,0.7467397596104737
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033849.jpg,Nevus,0.885275671813599,0.7941655613221404
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033852.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033857.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033858.jpg,Nevus,0.7849488896721889,0.646021293261002
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033860.jpg,Dermatofibroma,0.7165777817951731,0.5583336267915625
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033866.jpg,Solar or actinic keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033869.jpg,"Squamous cell carcinoma, NOS",0.7504574509112094,0.6005857515284043
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033872.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033873.jpg,Nevus,0.8533222737498272,0.7441692240245507
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033874.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033878.jpg,"Melanoma, NOS",0.21651859560057504,0.12140221651118711
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033881.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033884.jpg,Pigmented benign keratosis,0.8800023190758482,0.7857179832280774
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033886.jpg,"Melanoma, NOS",0.8251915655237989,0.7024052103368817
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033891.jpg,Dermatofibroma,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033896.jpg,Nevus,0.8385256059252428,0.7219492829139993
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033906.jpg,Nevus,0.8705664801593732,0.7707992235631699
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033913.jpg,Pigmented benign keratosis,0.9170510713628548,0.8468091588741241
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033922.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033924.jpg,Pigmented benign keratosis,0.8547746411736666,0.7463811682005272
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033925.jpg,"Melanoma, NOS",0.7442506483769067,0.5926745233154536
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033935.jpg,Nevus,0.9203828140908166,0.8525084873632591
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033940.jpg,Nevus,0.8337046397154002,0.7148314810340662
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033943.jpg,Nevus,0.7074451429534889,0.5473231090322941
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033944.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033947.jpg,"Melanoma, NOS",0.547836933844065,0.3772557962751805
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033953.jpg,"Melanoma, NOS",0.9307146607077954,0.8704081375733314
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033956.jpg,"Melanoma, NOS",0.7826982318436932,0.642977979921238
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033959.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033963.jpg,Nevus,0.8823933525255169,0.7895383894857009
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033967.jpg,"Melanoma, NOS",0.8920290034398277,0.8051014026623783
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033972.jpg,Nevus,0.8990608825258941,0.8166308819951982
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033973.jpg,Pigmented benign keratosis,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033990.jpg,Nevus,0.9776608187134503,0.9562979064180299
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033993.jpg,Nevus,0.8124384174752417,0.6841231894248347
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0033998.jpg,Nevus,0.8099325768788028,0.6805770506301128
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034022.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034023.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034029.jpg,Nevus,0.8256695164378759,0.7030980869485336
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034033.jpg,Nevus,0.8068298129710617,0.6762068158777197
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034037.jpg,Pigmented benign keratosis,0.9431035578817994,0.8923329858047959
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034051.jpg,"Melanoma, NOS",0.9394707880759845,0.88585092943512
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034054.jpg,Nevus,0.7149618029376765,0.5563739697171052
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034057.jpg,Pigmented benign keratosis,0.0002683033168997552,0.00013416965753194915
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034065.jpg,"Melanoma, NOS",0.8473733291886851,0.7351672060409924
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034083.jpg,Nevus,0.923100270404503,0.8571831202439212
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034085.jpg,"Melanoma, NOS",0.8837669902912622,0.791740597710747
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034087.jpg,"Melanoma, NOS",0.7421145093028827,0.5899698460561815
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034088.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034102.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034104.jpg,"Melanoma, NOS",0.906720505165489,0.8293583749165062
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034132.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034137.jpg,Nevus,0.7283646072969502,0.572777866577544
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034148.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034154.jpg,Nevus,0.9392426133999168,0.8854452726559435
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034182.jpg,Nevus,0.817296267930699,0.6910405757329674
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034185.jpg,Nevus,0.9193422614002373,0.8507247286189371
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034187.jpg,Nevus,0.9363313274908122,0.8802847650688183
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034193.jpg,Nevus,0.8773114547175765,0.7814379672831525
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034197.jpg,Pigmented benign keratosis,0.07348295199886311,0.03814290253756412
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034210.jpg,Nevus,0.862778997261019,0.7586731120714688
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034225.jpg,Nevus,0.8840792107520732,0.792241903968737
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034226.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034231.jpg,Nevus,0.7992679572141452,0.6656505604362315
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034236.jpg,"Melanoma, NOS",0.8514840596923009,0.7413776594726058
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034240.jpg,Nevus,0.8751149103435159,0.777959383043078
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034241.jpg,Nevus,0.4777617144314993,0.31385474860335194
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034252.jpg,Pigmented benign keratosis,0.7129317607413648,0.5539191621665849
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034258.jpg,Nevus,0.6981348593111679,0.5362574336553605
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034267.jpg,Nevus,0.9387488572547995,0.8845680531626877
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034268.jpg,Nevus,0.8421845347471157,0.7273909876157769
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034269.jpg,"Melanoma, NOS",0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034279.jpg,Nevus,0.8630672059393872,0.7591189298506371
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034304.jpg,Nevus,0.8663573284295383,0.7642243452510068
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034307.jpg,Nevus,0.0,0.0
+/Users/wakana/Downloads/Skin lesion database/ISIC-images/ISIC_0034313.jpg,"Melanoma, NOS",0.8006737554815235,0.6676029638649241

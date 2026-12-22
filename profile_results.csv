@@ -1,0 +1,8 @@
+,median ms,% of U-Net total
+1 load,0.95,8.5
+2 resize,0.69,6.2
+3 to_device,0.81,7.2
+4 model,8.11,72.8
+5 postprocess,0.42,3.8
+"Otsu (whole pipeline, CPU)",9.15,
+U-Net total,11.15,100.0
